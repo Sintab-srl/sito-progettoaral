@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Scrivi un articolo – Progetto ArAl</title>
+  <link rel="icon" href="/assets/img/favicon.svg">
+</head>
+<body>
+  <!-- Decap CMS 3.x: configurazione in config.yml -->
+  <script src="https://cdn.jsdelivr.net/npm/decap-cms@^3.0.0/dist/decap-cms.js"></script>
+  <script>
+    // Anteprima con lo stile del sito
+    CMS.registerPreviewStyle("/assets/css/fonts.css");
+    CMS.registerPreviewStyle("/assets/css/main.css");
+    var Anteprima = createClass({
+      render: function () {
+        var e = this.props.entry, img = e.getIn(["data", "image"]);
+        var allegati = e.getIn(["data", "allegati"]);
+        return h("div", {},
+          h("header", { className: "intestazione intestazione-articolo" },
+            h("div", { className: "contenitore stretto" }, h("h1", {}, e.getIn(["data", "title"]) || "Titolo dell'articolo"))),
+          h("div", {},
+            h("article", { className: "contenitore stretto prosa" },
+              img ? h("img", { className: "copertina", src: this.props.getAsset(img).toString() }) : null,
+              this.props.widgetFor("body"),
+              allegati && allegati.size ? h("div", { className: "allegati" }, h("h2", {}, "Documenti"),
+                h("ul", {}, allegati.map(function (a, i) { return h("li", { key: i }, a.get("titolo")); }).toArray())) : null)));
+      }
+    });
+    CMS.registerPreviewTemplate("articoli", Anteprima);
+    CMS.registerPreviewTemplate("pagine", Anteprima);
+
+    // Blocco "Link a un allegato": carica (o sceglie) un file e inserisce il link nel testo.
+    // Nel Markdown diventa un normale [testo](/assets/uploads/file.pdf) su una riga sua; il pattern
+    // riconosce solo i link ai file caricati, così gli altri link restano testo normale.
+    CMS.registerEditorComponent({
+      id: "allegato",
+      label: "Riga con allegato (link su una riga a sé)",
+      fields: [
+        { name: "testo", label: "Testo del link", widget: "string", hint: "Es. Scarica il bando (PDF)" },
+        { name: "file", label: "File", widget: "file", choose_url: false }
+      ],
+      pattern: /^\[([^\]\n]+)\]\((\/(?:assets|wp-content)\/uploads\/[^)\s]+)\)$/m,
+      fromBlock: function (m) { return { testo: m[1], file: m[2] }; },
+      toBlock: function (d) { return "[" + (d.testo || "Scarica il documento") + "](" + (d.file || "") + ")"; },
+      // Anteprima come elemento React (testo con escape automatico); href solo verso i file caricati
+      toPreview: function (d) {
+        var f = /^\/(?:assets|wp-content)\/uploads\/[^\s"'<>]+$/.test(d.file || "") ? d.file : "#";
+        return h("p", {}, h("a", { href: f }, d.testo || "Scarica il documento"));
+      }
+    });
+  </script>
+</body>
+</html>

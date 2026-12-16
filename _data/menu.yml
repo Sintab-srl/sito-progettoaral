@@ -1,0 +1,67 @@
+# Menu principale (in alto) e mappa "Esplora" della home. Stesse voci dei menu laterali del sito WordPress.
+- titolo: Il progetto
+  breve: Il progetto
+  descrizione: Cos'è ArAl, da dove nasce, con chi lavora
+  colore: blu
+  voci:
+    - { titolo: Visita guidata, url: /per-cominciare/ }
+    - { titolo: Storia del progetto, url: /storia-del-progetto/ }
+    - { titolo: Collaborazioni, url: /collaborazioni/ }
+    - { titolo: ArAl Project (English), url: /aral-project/ }
+    - { titolo: Story of the project, url: /project-history/ }
+- titolo: Glossari
+  breve: Glossari
+  descrizione: Il lessico dell'early algebra, per livello scolastico
+  colore: rosso
+  voci:
+    - { titolo: Glossario generale, url: /glossario-generale/ }
+    - { titolo: Glossario Infanzia e prima, url: /glossario-per-docenti-di-scuola-dellinfanzia-e-prima-primaria/ }
+    - { titolo: Glossario MTPAL, url: /glossario-mtpal/ }
+    - { titolo: Il sistema dei Glossari, url: /glossario-aral-generale/ }
+- titolo: Trascrizioni commentate
+  breve: Trascrizioni
+  descrizione: La metodologia dei diari di classe pluricommentati
+  colore: arancio
+  voci:
+    - { titolo: La metodologia, url: /la-metodologia-2/ }
+    - { titolo: Diari e Microdiari, url: /diari-2/ }
+    - { titolo: Diari 2022/2023, url: /diari-progetto-aral-20222023/ }
+    - { titolo: Diari 2023/2024, url: /diari-progetto-aral-20232024/ }
+- titolo: Curricolo Early Algebra
+  breve: Curricolo
+  descrizione: Un curricolo verticale dai 5 ai 14 anni
+  colore: verde
+  voci:
+    - { titolo: Testo del Curricolo, url: /curricolo/ }
+    - { titolo: Competenze e problemi, url: /parte-3/ }
+    - { titolo: Prove verifica competenze, url: /parte-4-20132014/ }
+- titolo: Area Problemi
+  breve: Problemi
+  descrizione: Problemi standard e non standard in classe
+  colore: giallo
+  voci:
+    - { titolo: Introduzione, url: /introduzione/ }
+    - { titolo: Traccia per i docenti, url: /guida-per-i-docenti/ }
+    - { titolo: Standard vs Non standard, url: /standard-vs-non-standard/ }
+- titolo: Spazio di studio
+  breve: Studio
+  descrizione: Pubblicazioni, presentazioni, video e immagini
+  colore: celeste
+  voci:
+    - { titolo: Pubblicazioni & Publications, url: /area-italiana-prova/ }
+    - { titolo: FAQ, url: /faq-2/ }
+    - { titolo: Approfondimenti, url: /approfondimenti/ }
+    - { titolo: Presentazioni Powerpoint, url: /1-presentazioni-powerpoint/ }
+    - { titolo: Lezioni in video, url: /lezioni-in-video/ }
+    - { titolo: Galleria, url: /immagini/ }
+- titolo: Progetti
+  breve: Progetti
+  descrizione: Le sperimentazioni nate dentro ArAl
+  colore: blu
+  voci:
+    - { titolo: Progetto ArAl-DaD / DDI, url: /manifesto-del-progetto-aral-ddi-ex-dad/ }
+    - { titolo: ArAl 2.0, url: /aral-2-0/ }
+    - { titolo: MatematOchetta, url: /matematochetta-2/ }
+    - { titolo: Minivideo, url: /progetto-minivideo/ }
+    - { titolo: Percorsi Formazione in Rete, url: /percorsi-di-formazione-in-rete-pfr/ }
+    - { titolo: MTPAL, url: /progetto-mtpal-2/ }

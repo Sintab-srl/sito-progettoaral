@@ -1,0 +1,20 @@
+---
+title: "Pubblicazioni in italiano di Nicolina A. Malara (2017-2010)"
+date: "2016-07-15 12:22:15 +0200"
+categories: ["Articoli"]
+tags: ["Early algebra", "formazione docenti"]
+---
+[<img alt="WorkInProgress-01" class="a-destra" src="/wp-content/uploads/2016/07/WorkInProgress-01.jpg"/>](/wp-content/uploads/2016/07/WorkInProgress-01.jpg)\
+[![inglese-mini](/wp-content/uploads/2016/07/inglese-mini.jpg)](/wp-content/uploads/2016/07/inglese-mini.jpg) [English publications by Nicolina A. Malara (2017-2010)](/2016/07/15/pubblicazioni-in-inglese-di-nicolina-a-malara-2016-2010/)
+
+1. Malara N.A., Navarra G.. (2016). Mutamenti di prospettiva nell’insegnamento dell’aritmetica: il progetto ArAl. *La vita scolastica, la rivista per la scuola primaria*. Giunti Scuola. Firenze. http://www.giuntiscuola.it/lavitascolastica/. In attesa di pubblicazione.
+2. Malara Nicolina A. (2016). [Innovazioni nell’insegnamento dell’algebra](/2016/07/15/malara-nicolina-a-2016-innovazioni-nellinsegnamento-dellalgebra/). *Alice & Bob.* n. 44. 1-22.
+3. Malara N. A. (2014). [La didattica dell’algebra tra ricerca, formazione e pratica di classe.](/2016/07/16/malara-n-a-2014-la-didattica-dellalgebra-tra-ricerca-formazione-e-pratica-di-classe/) In Ferrara, F. et al. (a cura di). *Conferenze e Seminari Mathesis subalpina 2013-2014*. Torino. Kim Williams Books. 35-55.
+4. Malara, N.A. (2013), [Processi di generalizzazione nell’insegnamento/apprendimento dell’algebra,](/2013/12/07/malara-n-a-2013-processi-di-generalizzazione-nellinsegnamentoapprendimento-dellalgebra/) in Borgato M.T. (a cura di), *Annali online formazione docente*, <http://annali.unife.it/ssis/>, (p.p. 13-36) ISSN: 2038-1034.
+5. Malara, N.A. (2013), [Formazione degli insegnanti per un approcio socio-costruttivo all’early algebra: studio di un caso](/2016/08/15/malara-n-a-2013-formazione-degli-insegnanti-per-un-approcio-socio-costruttivo-allearly-algebra-studio-di-un-caso/), *Annali online formazione docente*, http://annali.unife.it/ssis/, (p.p. 37-56) ISSN: 2038-1034.
+6. Malara, N.A.. (2012). [Il caso dell’algebra. Consolidamenti nella ricerca e mutamenti di prospettiva nell’insegnamento](/2016/07/16/malara-n-a-2012-il-caso-dellalgebra-consolidamenti-nella-ricerca-e-mutamenti-di-prospettiva-nellinsegnamento/). In Arzarello, F. (a cura di). *Insegnare matematica, oggi. Ricerca didattica, rilevamento degli apprendimenti. Pratiche di classe.* *Dossier Insegnare*. 52-61. ISSN 2240-2578.
+7. Malara, N.A.. (2012). [Uno sguardo sulla ricerca in educazione matematica in Italia](/2016/07/16/7454/). In Arzarello, F. (a cura di). *Insegnare matematica, oggi. Ricerca didattica, rilevamento degli apprendimenti. Pratiche di classe. Dossier Insegnare.* 4-8. ISSN 2240-2578.
+8. Malara, N.A.. (2012). [Studi circa la formazione degli insegnanti e lo sviluppo professionale degli insegnanti](/2016/07/16/malara-n-a-2012-studi-circa-la-formazione-degli-insegnanti-e-lo-sviluppo-professionale-degli-insegnanti/). *Insegnamento della Matematica e delle Scienze Integrate*. Vol. 35 A-B, n. 3. 255–294.
+9. Malara N.A., Navarra G., Sini S. (2012). *[Unità 12 – Successioni come funzioni: loro esplorazioni attraverso differenti registri di rappresentazione](/2023/12/04/la-collana-aral/).* Sintab Edizioni, Sulmona (AQ).
+10. Malara, N.A. (2010) [Processi educativi per promuovere nelle classi un approccio costruttivo all’early algebra: comportamenti, difficoltà e consapevolezze emerse negli insegnanti](/wp-content/uploads/2016/08/Malara-atti-NTSE-5-10-09.pdf), in Menabue, L., Santoro, G., (a cura di) *New Trends in Science and Technology Education, Selected Papers*, CLUEB Bologna, 107-128, ISBN: 8849133928
+11. Malara, N.A., Tortora, R. (2010), [Un progetto europeo per lo sviluppo professionale degli insegnanti attraverso metodologie di ricerca: il contributo italiano, le questioni sorte a livello internazionale, il nodo della figura dell’insegnante ricercatore](/wp-content/uploads/2016/09/Malara-Tortora-x-EDMAT.pdf). *L’Educazione Matematica, anno XXX, serie 1, vol.1, 5-15.*

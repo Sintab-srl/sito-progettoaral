@@ -1,0 +1,3 @@
+{%- comment -%} Trova il gruppo del menu che contiene la pagina corrente {%- endcomment -%}
+{%- assign sezione = nil -%}
+{%- for g in site.data.menu -%}{%- for v in g.voci -%}{%- if v.url == page.url %}{% assign sezione = g %}{% endif -%}{%- endfor -%}{%- endfor -%}

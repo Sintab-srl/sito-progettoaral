@@ -1,0 +1,190 @@
+# Pannello per scrivere articoli e pagine (Decap CMS). Guida: README.md, sezione "Pannello".
+# Online: login con GitHub; ogni modifica è una pull request che pubblica solo la redazione.
+# In locale (localhost) Decap usa il server sul disco (npx decap-server, porta 8083) al posto di GitHub.
+backend:
+  name: github
+  repo: Sintab-srl/sito-progettoaral
+  branch: main
+  # Login: servizio OAuth condiviso dei siti Sintab (repo Sintab-srl/cms-oauth, app Coolify cms-oauth).
+  base_url: https://cms-auth.sintab.it
+  auth_scope: public_repo
+  commit_messages:
+    create: 'Nuovo: {{collection}} {{slug}}'
+    update: 'Modifica: {{collection}} {{slug}}'
+    delete: 'Elimina: {{collection}} {{slug}}'
+    uploadMedia: 'Carica {{path}}'
+    deleteMedia: 'Elimina {{path}}'
+
+local_backend:
+  url: http://localhost:8083/api/v1
+
+publish_mode: editorial_workflow
+locale: it
+site_url: https://www.progettoaral.it
+display_url: https://www.progettoaral.it
+logo_url: /assets/img/favicon.svg
+
+# Indirizzi solo ASCII: niente accenti, trattini lunghi o virgolette tipografiche negli slug
+slug:
+  encoding: ascii
+  clean_accents: true
+  sanitize_replacement: '-'
+
+# File caricati dal pannello. Quelli importati da WordPress restano in /wp-content/uploads/.
+media_folder: assets/uploads
+public_folder: /assets/uploads
+
+collections:
+  - name: articoli
+    label: Articoli
+    label_singular: Articolo
+    description: >-
+      Diari, glossari, materiali e notizie. Un articolo nuovo resta in bozza finché non lo metti
+      "In revisione": a quel punto la redazione lo controlla e lo pubblica.
+    folder: _posts
+    create: true
+    delete: false
+    slug: '{{year}}-{{month}}-{{day}}-{{slug}}'
+    preview_path: '{{year}}/{{month}}/{{day}}/{{slug}}/'
+    preview_path_date_field: date
+    summary: '{{title}} · {{day}}/{{month}}/{{year}}'
+    sortable_fields: ['date', 'title']
+    view_groups:
+      - { label: Anno, field: date, pattern: '\d{4}' }
+    fields:
+      - { label: Titolo, name: title, widget: string }
+      - label: Data di pubblicazione
+        name: date
+        widget: datetime
+        format: 'YYYY-MM-DD HH:mm:ss ZZ'   # con il fuso (+0100/+0200): senza, YAML la leggerebbe come UTC
+        date_format: 'DD/MM/YYYY'
+        time_format: 'HH:mm'
+      - label: Categorie
+        name: categories
+        widget: select
+        multiple: true
+        required: false
+        hint: 'Ogni categoria ha la sua pagina d''archivio (/category/…/). Per una categoria nuova chiedi alla redazione.'
+        options:
+          - "Approfondimenti"
+          - "ArAl Project"
+          - "Aritmogoni"
+          - "Articoli"
+          - "BeeBot"
+          - "Bilancia"
+          - "Brioshi"
+          - "Buone pratiche"
+          - "Cannucce & Bicchieri"
+          - "Canoniche-Non canoniche"
+          - "Collezionisti in erba"
+          - "Curricolo Early Algebra"
+          - "Diari"
+          - "Early algebra"
+          - "FAQ"
+          - "Funzioni"
+          - "Griglia 0-99"
+          - "incognita"
+          - "Invalsi"
+          - "Linguaggio"
+          - "Mascherine"
+          - "Matematochetta"
+          - "Metodologia delle Trascrizioni Pluricommentate"
+          - "Microdiari"
+          - "Minivideo"
+          - "MSN"
+          - "MTPAL"
+          - "Numeri con segno"
+          - "Oggetti DaD"
+          - "Papers"
+          - "Pensiero algebrico"
+          - "Pensiero relazionale"
+          - "Piramidi"
+          - "Presentazioni"
+          - "Problemi"
+          - "Proprietà distributiva"
+          - "Rappresentare/Risolvere"
+          - "Relazioni"
+          - "Ricerca regolarità"
+          - "RMT"
+          - "Scatole & biglie"
+          - "Scienze"
+          - "Storia"
+          - "Tradurre"
+      - label: Tag
+        name: tags
+        widget: list
+        required: false
+        hint: 'Parole chiave separate da virgola, es. Primaria, Early algebra.'
+      - label: Immagine di copertina
+        name: image
+        widget: image
+        required: false
+        hint: 'Facoltativa. Compare in cima all''articolo.'
+      - label: Testo
+        name: body
+        widget: markdown
+        buttons: [bold, italic, link, heading-two, heading-three, bulleted-list, numbered-list, quote]
+        editor_components: [image, allegato]
+        sanitize_preview: true   # l'HTML scritto dagli autori non esegue script nell'anteprima di chi approva
+      - label: Allegati
+        name: allegati
+        widget: list
+        required: false
+        summary: '{{fields.titolo}}'
+        hint: 'Diari in PDF, presentazioni, schede: compaiono come elenco "Documenti" in fondo all''articolo.'
+        fields:
+          - { label: Titolo del documento, name: titolo, widget: string }
+          - { label: File, name: file, widget: file }
+      # Campi dell'import da WordPress: il pannello li conserva senza mostrarli
+      - { name: permalink, widget: hidden, required: false }
+      - { name: riservato, widget: hidden, required: false }
+      - { name: commenti, widget: hidden, required: false }
+
+  - name: pagine
+    label: Pagine
+    label_singular: Pagina
+    description: >-
+      Le pagine fisse del sito (glossari, curricolo, progetti…). Le voci del menu si cambiano in _data/menu.yml.
+    folder: _pagine
+    create: true
+    delete: false
+    slug: '{{slug}}'
+    preview_path: '{{permalink}}'
+    summary: '{{title}}  ({{permalink}})'
+    fields:
+      - { label: Titolo, name: title, widget: string }
+      - label: Indirizzo
+        name: permalink
+        widget: string
+        pattern: ['^/[a-z0-9/-]+/$', 'Inizia e finisce con "/", solo lettere minuscole, numeri e trattini']
+        hint: 'Es. /glossario-generale/. Non cambiarlo per le pagine esistenti: i link da fuori si romperebbero.'
+      - label: Testo
+        name: body
+        widget: markdown
+        buttons: [bold, italic, link, heading-two, heading-three, bulleted-list, numbered-list, quote]
+        editor_components: [image, allegato]
+        sanitize_preview: true
+      - { name: riservato, widget: hidden, required: false }
+
+  - name: impostazioni
+    label: Home page
+    files:
+      - name: home
+        label: Testi e riquadri della home
+        file: _data/home.yml
+        fields:
+          - { label: Ultimo aggiornamento, name: aggiornamento, widget: string, hint: 'Es. settembre 2026' }
+          - { label: Titolo grande, name: titolo, widget: string }
+          - { label: Sottotitolo, name: sottotitolo, widget: string }
+          - { label: Testo introduttivo, name: intro, widget: markdown, buttons: [bold, italic, link] }
+          - label: Riquadri in evidenza
+            name: evidenza
+            widget: list
+            summary: '{{fields.titolo}}'
+            fields:
+              - { label: Titolo, name: titolo, widget: string }
+              - { label: Testo, name: testo, widget: text }
+              - { label: Immagine, name: immagine, widget: image }
+              - { label: Link, name: url, widget: string, hint: 'Indirizzo della pagina, es. /2024/12/20/le-carte-uguale/' }
+              - { label: Riquadro largo, name: largo, widget: boolean, required: false, default: false }
+          - { label: Gruppo Facebook, name: facebook, widget: string }

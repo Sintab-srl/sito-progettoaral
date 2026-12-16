@@ -1,0 +1,38 @@
+title: Progetto ArAl
+description: Percorsi nell'aritmetica per favorire il pensiero prealgebrico. Early algebra dalla scuola dell'infanzia alla secondaria.
+lang: it
+url: "https://www.progettoaral.it"
+baseurl: ""
+timezone: Europe/Rome
+
+# Stessi indirizzi di WordPress: /AAAA/MM/GG/slug/
+permalink: /:year/:month/:day/:title/
+plugins:
+  - jekyll-sitemap
+
+collections:
+  pagine:
+    output: true
+
+defaults:
+  - scope: { path: "" }
+    values: { layout: pagina }
+  - scope: { path: "", type: posts }
+    values:
+      layout: articolo
+      render_with_liquid: false   # il testo scritto dagli autori non passa da Liquid
+  - scope: { path: "", type: pagine }
+    values:
+      layout: pagina
+      render_with_liquid: false
+
+exclude:
+  - Dockerfile
+  - nginx.conf
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor
+  - node_modules
+  - _riferimento
+  - tools

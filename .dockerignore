@@ -1,0 +1,6 @@
+_site/
+.jekyll-cache/
+vendor/
+_riferimento/
+.git/
+node_modules/

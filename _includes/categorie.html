@@ -1,0 +1,5 @@
+{%- comment -%} Etichette delle categorie di un articolo, con il link alla pagina /category/<slug>/ {%- endcomment -%}
+{%- for c in include.categorie -%}
+{%- assign cat = site.data.categorie | where: "nome", c | first -%}
+{%- if cat %}<a class="etichetta" href="/category/{{ cat.slug }}/">{{ c }}</a>{% endif -%}
+{%- endfor -%}

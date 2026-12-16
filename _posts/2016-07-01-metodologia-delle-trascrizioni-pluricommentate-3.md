@@ -1,0 +1,13 @@
+---
+title: "Metodologia delle Trascrizioni pluricommentate e formazione docenti"
+date: "2016-07-01 12:48:33 +0200"
+categories: ["Articoli", "Metodologia delle Trascrizioni Pluricommentate"]
+---
+[![Guida al blog](/wp-content/uploads/2013/12/omino-operaio-2.jpg)](/wp-content/uploads/2013/12/omino-operaio-2.jpg)
+
+1. Navarra G. (2014). [“Cinque per tre fa quin… ?” “… dici” “Bravo!” La metodologia delle trascrizioni pluricommentate come strumento per lo studio dei comportamenti linguistici dei docenti di matematica e la promozione di sensibilità e competenze in tale ambito](/2016/06/22/navarra-g-2014-cinque-per-tre-fa-quin-dici-bravo/). *Atti del Convegno Nazionale GISCEL 2014.* Roma. In stampa.
+2. Deon V., Navarra G. (2014). [Come parlano gli insegnanti…](/2013/05/21/deon-v-navarra-g-2013-come-parlano-gli-insegnanti/ "Deon V., Navarra G. (2013). Come parlano gli insegnanti?") . In *[L’italiano per capire](http://www.aracneeditrice.it/aracneweb/index.php/pubblicazione.html?item=9788854868175),* Colombo A. e Pallotti G. (a cura di). e  Reggio Emilia. Aracne Editrice. I Quaderni del GISCEL. 243-255. ISBN 978-88-548-6817-5.
+3. Navarra G. (2009). Quaderno ArAl 7 (coordinamento). Mura F., Sini S. (A cura di). *[Attività in ambiente early algebra. Collaborazione fra il Progetto ArAl e istituti di Sassari-Ossi-Porto Torres, Biennio 2006-2008](/2016/06/29/navarra-g-2009-quaderno-aral-7-mura-f-sini-s-a-cura-di/).* Self publishing. Reperibile presso Giancarlo Navarra (copie ad esaurimento).
+4. Navarra G. (2008). [La metodologia dei diari pluricommentati nel progetto ArAl e la formazione degli insegnanti.](/2016/06/30/navarra-g-2008-la-metodologia-dei-diari-pluricommentati-nel-progetto-aral-e-la-formazione-degli-insegnanti/) In D’Amore B. (Ed.), *Atti Incontri con la matematica n.22: La didattica della matematica in aula. Castel S. Pietro*. Pitagora Editrice Bologna. 136-139.
+5. Navarra G., Nughedu T., Traverso A. (2008). [Gli insegnanti di fronte alla metodologia dei diari pluricommentati](/2016/06/30/navarra-g-nughedu-t-traverso-a-2008-gli-insegnanti-di-fronte-alla-metodologia-dei-diari-pluricommentati/) (laboratorio). In D’Amore B. (Ed.), *Atti Incontri con la matematica n.20: La didattica della matematica in aula*. Castel S. Pietro. Pitagora Editrice Bologna. 251-252.
+6. Malara N.A., Navarra G. (2007). [Analisi critica di processi di classe in ambito aritmetico-algebrico come modalità di formazione degli insegnanti](/2016/06/30/malara-n-a-navarra-g-2007-analisi-critica-di-processi-di-classe-in-ambito-aritmetico-algebrico-come-modalita-di-formazione-degli-insegnanti/). In O. Robutti e M.Mosca (Eds). *Atti del III Convegno Nazionale DI.FI.MA*. Torino. 164-170.

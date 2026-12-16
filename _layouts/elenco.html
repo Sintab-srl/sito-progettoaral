@@ -1,0 +1,18 @@
+---
+layout: default
+---
+<header class="intestazione">
+  <div class="contenitore">
+    <nav class="briciole" aria-label="Percorso"><a href="/">Home</a> <span>/</span> <a href="/archivio/">Archivio</a></nav>
+    <p class="sopratitolo">{{ page.tipo }}</p>
+    <h1>{{ page.title }}</h1>
+    <p class="meta">{{ page.articoli.size }} {% if page.articoli.size == 1 %}articolo{% else %}articoli{% endif %}</p>
+  </div>
+</header>
+<div class="contenitore stretto">
+  {%- assign anni = page.articoli | group_by_exp: "p", "p.date | date: '%Y'" -%}
+  {%- for a in anni %}
+  <h2 class="anno">{{ a.name }}</h2>
+  <ul class="righe">{% for post in a.items %}{% include riga.html post=post %}{% endfor %}</ul>
+  {%- endfor %}
+</div>

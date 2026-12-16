@@ -1,0 +1,5 @@
+<li class="riga">
+  <time datetime="{{ include.post.date | date: '%Y-%m-%d' }}">{% include data.html data=include.post.date %}</time>
+  <a class="riga-titolo" href="{{ include.post.url }}">{{ include.post.title }}</a>{% if include.post.riservato %} <span class="riservato-segno">riservato</span>{% endif %}
+  {%- if include.post.categories.size > 0 %}<span class="riga-cat">{{ include.post.categories | join: " · " }}</span>{% endif %}
+</li>

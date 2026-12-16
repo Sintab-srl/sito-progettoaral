@@ -1,0 +1,47 @@
+---
+layout: default
+---
+<header class="intestazione intestazione-articolo">
+  <div class="contenitore stretto">
+    <nav class="briciole" aria-label="Percorso"><a href="/">Home</a> <span>/</span> <a href="/archivio/">Archivio</a></nav>
+    <div class="etichette">{% include categorie.html categorie=page.categories %}</div>
+    <h1>{{ page.title }}</h1>
+    <p class="meta"><time datetime="{{ page.date | date: '%Y-%m-%d' }}">{% include data.html data=page.date %}</time></p>
+  </div>
+</header>
+<div class="contenitore stretto">
+  <article class="prosa">
+    {% if page.riservato %}{% include riservato.html %}{% endif %}
+    {% if page.image %}<img class="copertina" src="{{ page.image }}" alt="">{% endif %}
+    {{ content }}
+    {%- if page.allegati.size > 0 %}
+    <section class="allegati">
+      <h2>Documenti</h2>
+      <ul>{% for a in page.allegati %}<li><a href="{{ a.file }}">{{ a.titolo }}</a></li>{% endfor %}</ul>
+    </section>
+    {%- endif %}
+  </article>
+
+  {%- if page.tags.size > 0 %}
+  <p class="tag"><span>Tag:</span>
+    {%- for t in page.tags %}{% assign tg = site.data.tag | where: "nome", t | first %}{% if tg %} <a href="/tag/{{ tg.slug }}/">#{{ t }}</a>{% endif %}{% endfor %}
+  </p>
+  {%- endif %}
+
+  {%- if page.commenti %}
+  <section class="commenti" aria-labelledby="commenti-titolo">
+    <h2 id="commenti-titolo">Commenti</h2>
+    {%- for c in page.commenti %}
+    <div class="commento">
+      <p class="commento-meta"><strong>{{ c.autore }}</strong> · {% include data.html data=c.data %}</p>
+      {{ c.testo | escape | newline_to_br }}
+    </div>
+    {%- endfor %}
+  </section>
+  {%- endif %}
+
+  <nav class="vicini" aria-label="Altri articoli">
+    {% if page.previous %}<a class="vicino" href="{{ page.previous.url }}"><span>← Precedente</span>{{ page.previous.title }}</a>{% else %}<span></span>{% endif %}
+    {% if page.next %}<a class="vicino vicino-dopo" href="{{ page.next.url }}"><span>Successivo →</span>{{ page.next.title }}</a>{% endif %}
+  </nav>
+</div>

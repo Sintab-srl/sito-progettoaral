@@ -1,0 +1,22 @@
+---
+layout: default
+title: Cerca
+permalink: /cerca/
+---
+<header class="intestazione">
+  <div class="contenitore">
+    <nav class="briciole" aria-label="Percorso"><a href="/">Home</a></nav>
+    <h1>Cerca nel sito</h1>
+  </div>
+</header>
+<div class="contenitore stretto">
+  <form class="cerca" role="search" action="/cerca/">
+    <label class="vh" for="q">Parole da cercare</label>
+    <input id="q" name="q" type="search" placeholder="Es. piramidi, bilancia, Monteroni, glossario…" autocomplete="off">
+    <button class="btn" type="submit">Cerca</button>
+  </form>
+  <p id="esito" class="meta" aria-live="polite"></p>
+  <ul id="risultati" class="righe"></ul>
+  <noscript><p>La ricerca richiede JavaScript. Puoi sfogliare l'<a href="/archivio/">archivio per anno e per tema</a>.</p></noscript>
+</div>
+<script src="/assets/js/cerca.js" defer></script>

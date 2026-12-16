@@ -1,0 +1,23 @@
+---
+layout: default
+title: Archivio
+permalink: /archivio/
+---
+<header class="intestazione">
+  <div class="contenitore">
+    <nav class="briciole" aria-label="Percorso"><a href="/">Home</a></nav>
+    <h1>Archivio</h1>
+    <p class="meta">{{ site.posts.size }} articoli dal 2013 a oggi. <a href="/cerca/">Cerca per parola</a> oppure sfoglia per anno o per tema.</p>
+  </div>
+</header>
+<div class="contenitore stretto">
+  {%- assign anni = site.posts | group_by_exp: "p", "p.date | date: '%Y'" -%}
+  <nav class="anni" aria-label="Anni">{% for a in anni %}<a href="#a{{ a.name }}">{{ a.name }} <small>{{ a.items.size }}</small></a>{% endfor %}</nav>
+  <details class="temi"><summary>Sfoglia per tema</summary><p class="nuvola">
+    {%- for c in site.data.categorie %}{% assign n = site.categories[c.nome] | size %}{% if n > 0 %}<a class="etichetta" href="/category/{{ c.slug }}/">{{ c.nome }} <small>{{ n }}</small></a>{% endif %}{% endfor -%}
+  </p></details>
+  {%- for a in anni %}
+  <h2 class="anno" id="a{{ a.name }}">{{ a.name }}</h2>
+  <ul class="righe">{% for post in a.items %}{% include riga.html post=post %}{% endfor %}</ul>
+  {%- endfor %}
+</div>

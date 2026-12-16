@@ -1,0 +1,22 @@
+---
+layout: default
+---
+{% include sezione.html %}
+<header class="intestazione{% if sezione %} colore-{{ sezione.colore }}{% endif %}">
+  <div class="contenitore">
+    <nav class="briciole" aria-label="Percorso"><a href="/">Home</a>{% if sezione %} <span>/</span> {{ sezione.titolo }}{% endif %}</nav>
+    <h1>{{ page.title }}</h1>
+  </div>
+</header>
+<div class="contenitore{% if sezione %} con-lato{% endif %}">
+  <article class="prosa">
+    {% if page.riservato %}{% include riservato.html %}{% endif %}
+    {{ content }}
+  </article>
+  {%- if sezione %}
+  <aside class="lato colore-{{ sezione.colore }}">
+    <h2>{{ sezione.titolo }}</h2>
+    <ul>{% for v in sezione.voci %}<li><a href="{{ v.url }}"{% if v.url == page.url %} aria-current="page"{% endif %}>{{ v.titolo }}</a></li>{% endfor %}</ul>
+  </aside>
+  {%- endif %}
+</div>

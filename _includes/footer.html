@@ -1,0 +1,16 @@
+<footer class="piede">
+  <div class="contenitore piede-griglia">
+    <div class="piede-marchio">
+      <a class="marchio marchio-chiaro" href="/">{% include logo.html %}<span class="marchio-testo"><span class="marchio-nome">Progetto <b>ArAl</b></span><span class="marchio-motto">Aritmetica e Algebra</span></span></a>
+      <p>Percorsi nell'aritmetica per favorire il pensiero prealgebrico: ricerca, materiali e diari di classe dalla scuola dell'infanzia alla secondaria di primo grado.</p>
+      <p><a class="btn btn-chiaro" href="{{ site.data.home.facebook }}" rel="noopener">Gruppo Facebook Progetto ArAl</a></p>
+    </div>
+    {%- for g in site.data.menu limit: 3 offset: 1 %}
+    <div><h2>{{ g.titolo }}</h2><ul>{% for v in g.voci %}<li><a href="{{ v.url }}">{{ v.titolo }}</a></li>{% endfor %}</ul></div>
+    {%- endfor %}
+  </div>
+  <div class="contenitore piede-fondo">
+    <span>© Progetto ArAl</span>
+    <span><a href="/mappa-degli-archivi/">Mappa degli archivi</a> · <a href="/archivio/">Tutti gli articoli</a> · <a href="/cookie-policy/">Cookie e privacy</a></span>
+  </div>
+</footer>
