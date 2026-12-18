@@ -6,3 +6,4 @@ vendor/
 _riferimento/
 _pagine-importate/
 .env
+__pycache__/

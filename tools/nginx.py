@@ -56,6 +56,13 @@ map $uri $pagina_allegato {{
 {mappa_uri}
 }}
 
+# Domini di anteprima (es. anteprima-progettoaral.sintab.it): non indicizzati; solo il dominio vero sì
+map $host $robots_host {{
+    default "noindex, nofollow";
+    www.progettoaral.it "";
+    progettoaral.it "";
+}}
+
 server {{
     listen 80;
     server_name _;
@@ -89,6 +96,7 @@ server {{
     location ^~ /wp-content/uploads/ {{
         expires 30d;
         add_header Cache-Control "public";
+        add_header X-Robots-Tag $robots_host always;
         try_files $uri =404;
     }}
 
@@ -111,6 +119,7 @@ server {{
     location ~* \\.(?:css|js|woff2?|svg|png|jpe?g|gif|webp|avif|ico)$ {{
         expires 7d;
         add_header Cache-Control "public";
+        add_header X-Robots-Tag $robots_host always;
         try_files $uri =404;
     }}
 
@@ -119,6 +128,7 @@ server {{
     server_tokens off;
     add_header X-Content-Type-Options nosniff always;
     add_header Referrer-Policy strict-origin-when-cross-origin always;
+    add_header X-Robots-Tag $robots_host always;
 }}
 """
 (R / "nginx.conf").write_text(conf)
