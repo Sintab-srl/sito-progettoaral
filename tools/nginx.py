@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Genera nginx.conf: redirect dai vecchi indirizzi WordPress (ID, pagine-allegato, archivi) + regole del sito.
 Legge _riferimento/api/ (vedi tools/importa.py). Rilanciare dopo un nuovo import."""
-import glob, json, re, urllib.parse
+import glob, json, os, re, unicodedata, urllib.parse
 from pathlib import Path
 
 R = Path(__file__).resolve().parent.parent
@@ -31,6 +31,16 @@ def q(s):
 
 mappa_id = "\n".join(f"    {i} {u};" for i, u in sorted(ids.items()))
 mappa_att = "\n".join(f"    {i} {q(u)};" for i, u in sorted(allegati_id.items()))
+# Allegati con lettere accentate scomposte nel nome (es. "a" + accento, file caricati da Mac): i link degli
+# articoli usano quella forma, ma la sitemap e chi riscrive il link usano la forma composta ("à") -> 301
+scomposti = []
+for cartella, _, nomi in os.walk(R / "wp-content/uploads"):
+    for nome in nomi:
+        if unicodedata.normalize("NFC", nome) != nome:
+            vero = "/" + str(Path(cartella, nome).relative_to(R))
+            scomposti.append((unicodedata.normalize("NFC", vero), urllib.parse.quote(vero)))
+regole_nfc = "\n".join(f"    location = {q(a)} {{ return 301 {b}; }}" for a, b in sorted(scomposti))
+
 mappa_uri = "\n".join(f"    {q(k)} {q(v)};" for k, v in sorted(allegati_uri.items()))
 
 conf = f"""# Generato da tools/nginx.py: non modificare a mano le mappe, rilanciare lo script.
@@ -91,6 +101,8 @@ server {{
         add_header X-Robots-Tag "noindex" always;
         try_files $uri $uri/index.html =404;
     }}
+
+{regole_nfc}
 
     # Allegati di WordPress: stessi percorsi di prima (diari e schede sono linkati anche da fuori)
     location ^~ /wp-content/uploads/ {{
