@@ -59,7 +59,13 @@ non va più rilanciato quando si comincia a scrivere dal pannello.
 - Pagine: titolo, indirizzo, testo. Le voci del menu si cambiano in `_data/menu.yml`.
 - Home: testi e riquadri in evidenza.
 
-## Pubblicazione (non ancora fatta)
+## Pubblicazione
 
+Online su www.progettoaral.it dal 2026-12-19: app Coolify `sito-progettoaral` (progetto "Siti statici"),
+repository pubblico `Sintab-srl/sito-progettoaral`; un push su `main` fa partire il deploy.
 Dockerfile come gli altri siti Jekyll: build con Ruby, servito da nginx con `nginx.conf`.
-Repository previsto: `Sintab-srl/sito-progettoaral`.
+La build installa `tzdata`: senza, Jekyll ignora `timezone: Europe/Rome` e gli articoli scritti fra
+mezzanotte e le 2 finiscono all'indirizzo del giorno prima.
+
+Il WordPress (`wp-progettoaral-app` e `mariadb-progettoaral`) è fermo ma non cancellato, sul dominio
+`vecchio-progettoaral.sintab.it`; copia finale in `hbox:dismessi/progettoaral-2026-12-19/`.
