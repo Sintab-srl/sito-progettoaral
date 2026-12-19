@@ -13,10 +13,10 @@
   descrizione: The vocabulary of early algebra, by school level
   colore: rosso
   voci:
-    - { titolo: General glossary, url: /glossario-generale/, it: true }
-    - { titolo: Kindergarten and Year 1 glossary, url: /glossario-per-docenti-di-scuola-dellinfanzia-e-prima-primaria/, it: true }
-    - { titolo: MTPAL glossary, url: /glossario-mtpal/, it: true }
-    - { titolo: The glossary system, url: /glossario-aral-generale/, it: true }
+    - { titolo: General glossary, url: /en/general-glossary/ }
+    - { titolo: Kindergarten and Year 1 glossary, url: /en/early-years-glossary/ }
+    - { titolo: MTPAL glossary, url: /en/mtpal-glossary/ }
+    - { titolo: The glossary system, url: /en/glossary-system/ }
 - titolo: Commented transcripts
   breve: Transcripts
   descrizione: The methodology of multi-commented classroom diaries

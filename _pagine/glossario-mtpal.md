@@ -1,6 +1,7 @@
 ---
 title: "Glossario MTPAL"
 permalink: "/glossario-mtpal/"
+ref: glossario-mtpal
 ---
 Questo glossario è stato redatto in collaborazione con i linguisti nell’ambito del Progetto [MTPAL](/progetto-mtpal-2/) (Metodologia delle Trascrizioni Pluricommentate in Ambito Linguistico)
 

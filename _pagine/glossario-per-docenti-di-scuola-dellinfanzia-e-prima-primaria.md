@@ -1,6 +1,7 @@
 ---
 title: "Glossario  per docenti di scuola dell’infanzia e prima primaria"
 permalink: "/glossario-per-docenti-di-scuola-dellinfanzia-e-prima-primaria/"
+ref: glossario-infanzia
 ---
 [Tutti i termini](/category/glossario-infanzia/)
 

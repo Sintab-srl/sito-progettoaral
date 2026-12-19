@@ -1,6 +1,7 @@
 ---
 title: "Il sistema dei Glossari"
 permalink: "/glossario-aral-generale/"
+ref: glossario-sistema
 ---
 I tre **Glossari** sono la chiave di volta del progetto ArAl. Assieme al [quadro teorico](http://www.pitagoragroup.it/pited/Aral%20quadro.htm#navarra%20quadro) aiutano l’insegnante a capire come [l’approccio all’aritmetica in una prospettiva algebrica](/2015/05/06/pre-algebrico-pensiero/ "Pre-algebrico (pensiero)") necessiti di un’ampia componente linguistica organizzata attorno alla concezione della matematica come linguaggio, all’uso del linguaggio naturale come [mediatore](/2015/05/19/mediatore-didattico/ "Mediatore didattico") verso le [rappresentazioni](/2015/04/26/rappresentazione-2/ "Rappresentazione") in linguaggio algebrico, al ricorso costante alla [verbalizzazione](/2013/03/04/verbalizzare-verbalizzazione/ "Verbalizzare, verbalizzazione") e all’[argomentazione](/2015/07/21/argomentare-argomentazione/ "Argomentare, argomentazione"). A sua volta, per potersi sviluppare, la componente linguistica deve poggiare su una base altrettanto forte costituita da presupposti di natura sociale, didattica e psicologica.\
 L’insegnante deve imparare ad integrare questa impalcatura teorica con la realtà della classe e con le [micro-decisioni che deve adottare quotidianamente nel corso di altrettante micro-situazioni](/2015/05/16/microsituazioni-e-microdecisioni/ "Microsituazioni e microdecisioni").

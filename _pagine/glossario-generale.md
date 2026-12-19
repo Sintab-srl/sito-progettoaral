@@ -1,6 +1,7 @@
 ---
 title: "Glossario generale"
 permalink: "/glossario-generale/"
+ref: glossario-generale
 ---
 [Tutti i termini](/category/glossario-generale/)
 
