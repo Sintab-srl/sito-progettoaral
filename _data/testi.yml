@@ -1,0 +1,75 @@
+# Testi fissi dell'interfaccia, per lingua. La lingua di una pagina è nel campo `lang` (predefinita: it).
+# Pagine tradotte l'una dell'altra hanno lo stesso `ref`: il selettore IT/EN della testata le collega.
+it:
+  home: /
+  nome: Progetto ArAl
+  marchio: Progetto <b>ArAl</b>
+  motto: Aritmetica e Algebra
+  sottotitolo: Percorsi nell'aritmetica per favorire il pensiero prealgebrico
+  descrizione: Percorsi nell'aritmetica per favorire il pensiero prealgebrico. Early algebra dalla scuola dell'infanzia alla secondaria.
+  og_locale: it_IT
+  salta: Vai al contenuto
+  marchio_aria: Progetto ArAl, home
+  menu_aria: Principale
+  briciole_aria: Percorso
+  archivio: Archivio
+  cerca: Cerca
+  cerca_aria: Cerca nel sito
+  # selettore di lingua: porta all'altra lingua
+  altra: { lang: en, sigla: EN, nome: English, home: /en/ }
+  solo_it: ""
+  piede: "Percorsi nell'aritmetica per favorire il pensiero prealgebrico: ricerca, materiali e diari di classe dalla scuola dell'infanzia alla secondaria di primo grado."
+  facebook: Gruppo Facebook Progetto ArAl
+  mappa: Mappa degli archivi
+  tutti: Tutti gli articoli
+  cookie: Cookie e privacy
+  mesi: gennaio,febbraio,marzo,aprile,maggio,giugno,luglio,agosto,settembre,ottobre,novembre,dicembre
+  # home
+  aggiornato: aggiornato a
+  visita: { testo: Inizia la visita guidata, url: /per-cominciare/ }
+  diari: { testo: Diari e microdiari, url: /diari-2/ }
+  intro: Che cos'è l'early algebra
+  esplora: Esplora il progetto
+  archivio_testo: "articoli dal 2013: diari, glossari, materiali e pubblicazioni."
+  archivio_anni: Tutti gli articoli per anno
+  evidenza: In evidenza
+  ultimi: Ultimi articoli
+  tutto_archivio: Tutto l'archivio →
+  temi: Temi
+  articolo: Articolo
+
+en:
+  home: /en/
+  nome: ArAl Project
+  marchio: <b>ArAl</b> Project
+  motto: Arithmetic and Algebra
+  sottotitolo: Paths in arithmetic to foster pre-algebraic thinking
+  descrizione: Paths in arithmetic to foster pre-algebraic thinking. Early algebra from kindergarten to lower secondary school.
+  og_locale: en_GB
+  salta: Skip to content
+  marchio_aria: ArAl Project, home
+  menu_aria: Main
+  briciole_aria: Breadcrumb
+  archivio: Archive
+  cerca: Search
+  cerca_aria: Search the site
+  altra: { lang: it, sigla: IT, nome: Italiano, home: / }
+  solo_it: In Italian
+  piede: "Paths in arithmetic to foster pre-algebraic thinking: research, materials and classroom diaries from kindergarten to lower secondary school."
+  facebook: ArAl Project Facebook group
+  mappa: Archive map
+  tutti: All articles
+  cookie: Cookies and privacy
+  mesi: January,February,March,April,May,June,July,August,September,October,November,December
+  aggiornato: updated
+  visita: { testo: Start the guided tour, url: /en/guided-tour/ }
+  diari: { testo: The ArAl Units in English, url: /2016/01/15/aral-units/ }
+  intro: What is early algebra
+  esplora: Explore the project
+  archivio_testo: "articles since 2013, in Italian: diaries, glossaries, materials and publications."
+  archivio_anni: All articles by year
+  evidenza: Featured
+  ultimi: Latest articles (in Italian)
+  tutto_archivio: Full archive →
+  temi: Topics (in Italian)
+  articolo: Article

@@ -1,0 +1,12 @@
+{%- comment -%}
+Lingua della pagina (campo `lang`, predefinito it): testi dell'interfaccia (`t`) e menu (`menu`).
+`traduzione`: indirizzo della stessa pagina nell'altra lingua (pagine con lo stesso `ref`), se esiste.
+{%- endcomment -%}
+{%- assign lang = page.lang | default: site.lang -%}
+{%- assign t = site.data.testi[lang] -%}
+{%- if lang == "en" %}{% assign menu = site.data.menu_en %}{% else %}{% assign menu = site.data.menu %}{% endif -%}
+{%- assign traduzione = nil -%}
+{%- if page.ref -%}
+  {%- for p in site.pages %}{% if p.ref == page.ref and p.lang == t.altra.lang %}{% assign traduzione = p.url %}{% endif %}{% endfor -%}
+  {%- for p in site.pagine %}{% if p.ref == page.ref and p.lang == t.altra.lang %}{% assign traduzione = p.url %}{% endif %}{% endfor -%}
+{%- endif -%}

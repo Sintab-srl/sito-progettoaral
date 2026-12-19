@@ -1,6 +1,7 @@
 ---
 title: "Visita guidata"
 permalink: "/per-cominciare/"
+ref: visita-guidata
 ---
 [<img alt="Omini-frecce-380x267" class="a-sinistra" src="/wp-content/uploads/2015/07/omini-frecce-380x267.jpg"/>](/wp-content/uploads/2015/07/omini-frecce-380x267.jpg)I visitatori che entrano nel sito per la prima volta possono sentirsi disorientati.\
 Diamo a docenti di matematica che non conoscano l’early algebra, e a docenti dell’area letteraria che siano interessati a questi argomenti, alcuni suggerimenti per una prima possibile navigazione.

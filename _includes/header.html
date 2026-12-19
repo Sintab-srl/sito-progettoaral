@@ -1,25 +1,26 @@
 <header class="testata">
   <div class="contenitore testata-riga">
-    <a class="marchio" href="/" aria-label="Progetto ArAl, home">
+    <a class="marchio" href="{{ t.home }}" aria-label="{{ t.marchio_aria }}">
       {% include logo.html %}
-      <span class="marchio-testo"><span class="marchio-nome">Progetto <b>ArAl</b></span><span class="marchio-motto">Aritmetica e Algebra</span></span>
+      <span class="marchio-testo"><span class="marchio-nome">{{ t.marchio }}</span><span class="marchio-motto">{{ t.motto }}</span></span>
     </a>
     <button class="menu-apri" type="button" aria-expanded="false" aria-controls="menu-principale"><span></span><span class="vh">Menu</span></button>
-    <nav id="menu-principale" class="menu" aria-label="Principale">
+    <nav id="menu-principale" class="menu" aria-label="{{ t.menu_aria }}">
       <ul class="menu-lista">
-        {%- for g in site.data.menu %}
+        {%- for g in menu %}
         <li class="menu-voce">
           <button class="menu-gruppo" type="button" aria-expanded="false">{{ g.breve | default: g.titolo }}</button>
           <ul class="menu-sotto colore-{{ g.colore }}">
-            {%- for v in g.voci %}<li><a href="{{ v.url }}"{% if page.url == v.url %} aria-current="page"{% endif %}>{{ v.titolo }}</a></li>{% endfor %}
+            {%- for v in g.voci %}<li><a href="{{ v.url }}"{% if page.url == v.url %} aria-current="page"{% endif %}>{{ v.titolo }}{% if v.it %} {% include solo-it.html %}{% endif %}</a></li>{% endfor %}
           </ul>
         </li>
         {%- endfor %}
-        <li class="menu-voce"><a class="menu-link" href="/archivio/"{% if page.url == "/archivio/" %} aria-current="page"{% endif %}>Archivio</a></li>
+        <li class="menu-voce"><a class="menu-link" href="/archivio/"{% if page.url == "/archivio/" %} aria-current="page"{% endif %}{% if lang != "it" %} hreflang="it"{% endif %}>{{ t.archivio }}</a></li>
       </ul>
-      <a class="menu-cerca" href="/cerca/" aria-label="Cerca nel sito">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span>Cerca</span>
+      <a class="menu-cerca" href="/cerca/" aria-label="{{ t.cerca_aria }}">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span>{{ t.cerca }}</span>
       </a>
+      <a class="menu-lingua" href="{{ traduzione | default: t.altra.home }}" hreflang="{{ t.altra.lang }}" lang="{{ t.altra.lang }}" title="{{ t.altra.nome }}"><span aria-hidden="true">{{ t.altra.sigla }}</span><span class="vh">{{ t.altra.nome }}</span></a>
     </nav>
   </div>
 </header>

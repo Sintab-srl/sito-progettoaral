@@ -7,8 +7,6 @@
     - { titolo: Visita guidata, url: /per-cominciare/ }
     - { titolo: Storia del progetto, url: /storia-del-progetto/ }
     - { titolo: Collaborazioni, url: /collaborazioni/ }
-    - { titolo: ArAl Project (English), url: /aral-project/ }
-    - { titolo: Story of the project, url: /project-history/ }
 - titolo: Glossari
   breve: Glossari
   descrizione: Il lessico dell'early algebra, per livello scolastico

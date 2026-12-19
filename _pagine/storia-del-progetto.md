@@ -1,6 +1,7 @@
 ---
 title: "Storia del progetto"
 permalink: "/storia-del-progetto/"
+ref: storia
 ---
 Anni ’80\
 Le premesse sociali e culturali del progetto ArAl nascono dalla collaborazione fra dirigenti scolastici ed insegnanti di scuola elementare e media della provincia di Belluno e il GREM (Gruppo di Ricerca in Educazione Matematica, operante dal 1984 presso il Dipartimento di Matematica dell’Università di Modena/Reggio Emilia sotto la direzione di Nicolina A. Malara con finanziamenti CNR, MPI ed enti territoriali). Tali premesse si evolvono attraverso attività sperimentali svolte in compresenza da docenti e ricercatori in classi di scuola elementare su temi vari concernenti la didattica della matematica (aritmetica e algebra, logica, storia della matematica, problem-solving, trasformazioni geometriche, pop geometry, relazioni della matematica con l’arte e con la musica).

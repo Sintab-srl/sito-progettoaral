@@ -165,6 +165,9 @@ collections:
         editor_components: [image, allegato]
         sanitize_preview: true
       - { name: riservato, widget: hidden, required: false }
+      # Versione inglese: lang (en; vuoto = italiano) e ref (uguale nelle due traduzioni, per il selettore IT/EN)
+      - { name: lang, widget: hidden, required: false }
+      - { name: ref, widget: hidden, required: false }
 
   - name: impostazioni
     label: Home page
@@ -185,6 +188,26 @@ collections:
               - { label: Titolo, name: titolo, widget: string }
               - { label: Testo, name: testo, widget: text }
               - { label: Immagine, name: immagine, widget: image }
+              - { label: Seconda immagine, name: immagine2, widget: image, required: false, hint: 'Facoltativa: affiancata alla prima, alla stessa altezza (per i riquadri larghi)' }
               - { label: Link, name: url, widget: string, hint: 'Indirizzo della pagina, es. /2024/12/20/le-carte-uguale/' }
               - { label: Riquadro largo, name: largo, widget: boolean, required: false, default: false }
           - { label: Gruppo Facebook, name: facebook, widget: string }
+      - name: home_en
+        label: Home in inglese (/en/)
+        file: _data/home_en.yml
+        fields:
+          - { label: Ultimo aggiornamento, name: aggiornamento, widget: string, hint: 'In inglese, es. September 2026' }
+          - { label: Titolo grande, name: titolo, widget: string }
+          - { label: Sottotitolo, name: sottotitolo, widget: string }
+          - { label: Testo introduttivo, name: intro, widget: markdown, buttons: [bold, italic, link] }
+          - label: Riquadri in evidenza
+            name: evidenza
+            widget: list
+            summary: '{{fields.titolo}}'
+            fields:
+              - { label: Titolo, name: titolo, widget: string }
+              - { label: Testo, name: testo, widget: text, hint: 'Se la pagina collegata è in italiano, scrivilo (es. "In Italian.")' }
+              - { label: Immagine, name: immagine, widget: image }
+              - { label: Seconda immagine, name: immagine2, widget: image, required: false, hint: 'Facoltativa: affiancata alla prima, alla stessa altezza (per i riquadri larghi)' }
+              - { label: Link, name: url, widget: string }
+              - { label: Riquadro largo, name: largo, widget: boolean, required: false, default: false }

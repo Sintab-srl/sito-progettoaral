@@ -13,20 +13,21 @@ intro: |
 evidenza:
   - titolo: Progetto ArAl-DDI
     testo: Il manifesto e i materiali dell'ex Progetto ArAl-DaD per la didattica digitale integrata.
-    immagine: /wp-content/uploads/2020/04/Trenino4Vagoni.png
+    immagine: /assets/img/evidenza/trenino.png
+    immagine2: /assets/img/logonumeri.svg
     url: /manifesto-del-progetto-aral-ddi-ex-dad/
     largo: true
   - titolo: I testi ArAl
     testo: G. Navarra (2022). Aritmetica e Algebra. Un percorso intrecciato dai 5 ai 14 anni.
-    immagine: /wp-content/uploads/2023/12/Screenshot-2023-12-04-alle-17.56.55.png
+    immagine: /assets/img/evidenza/testi-aral.jpg
     url: /2023/12/04/10755/
   - titolo: Matematica e pensiero relazionale
     testo: G. Navarra, M.G. Della Picca, A. Traverso (2023). Un percorso educativo per la scuola primaria.
-    immagine: /wp-content/uploads/2026/01/Screenshot-2026-01-23-alle-19.25.38.png
+    immagine: /assets/img/evidenza/mpr.jpg
     url: /2023/12/04/g-navarra-m-g-della-picca-a-traverso-2023-matematica-e-pensiero-relazionale-un-percorso-educativo-per-la-scuola-primaria-classe-prima-sintab-edizioni-sulmona-aq/
   - titolo: I materiali ArAl
     testo: Le carte UGUALE. Cinque mazzi e sette giochi con Zezè e Rino, collezionisti di semi.
-    immagine: /wp-content/uploads/2024/12/Carte-UGUALE.jpeg
+    immagine: /assets/img/evidenza/carte-uguale.jpg
     url: /2024/12/20/le-carte-uguale/
   - titolo: La Collana ArAl
     testo: Le 14 Unità della Collana, ora disponibili presso Sintab Edizioni.

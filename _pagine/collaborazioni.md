@@ -1,6 +1,7 @@
 ---
 title: "Collaborazioni"
 permalink: "/collaborazioni/"
+ref: collaborazioni
 ---
 Sedi delle scuole (quasi tutti Istituti Comprensivi) che collaborano o hanno collaborato con il progetto ArAl dall’inizio della sua attività (2000).
 

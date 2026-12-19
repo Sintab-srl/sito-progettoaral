@@ -122,6 +122,9 @@ server {{
     location ~ ^/category/senza-categoria/?$ {{ return 301 /archivio/; }}
     # Gallerie del plugin Photo Gallery (c'era solo una galleria di prova)
     location ~ ^/bwg_gallery(/|$) {{ return 301 /; }}
+    # Pagine inglesi del vecchio sito: ora nella versione inglese (/en/)
+    location ~ ^/aral-project/?$ {{ return 301 /en/; }}
+    location ~ ^/project-history/?$ {{ return 301 /en/project-history/; }}
 
     # Archivi per data (/2015/, /2015/05/, /2015/05/15/) -> archivio, all'anno giusto
     location ~ "^/(?<anno>\\d{{4}})(/\\d{{2}}){{0,2}}/?$" {{ return 301 /archivio/#a$anno; }}

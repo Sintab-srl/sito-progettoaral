@@ -1,0 +1,67 @@
+# English menu: same groups as _data/menu.yml (in alto, schede "Explore" della home, barra laterale).
+# `it: true` = la pagina è solo in italiano: accanto alla voce compare "IT".
+- titolo: The project
+  breve: The project
+  descrizione: What ArAl is, where it comes from, who it works with
+  colore: blu
+  voci:
+    - { titolo: Guided tour, url: /en/guided-tour/ }
+    - { titolo: Story of the project, url: /en/project-history/ }
+    - { titolo: Collaborations, url: /en/collaborations/ }
+- titolo: Glossaries
+  breve: Glossaries
+  descrizione: The vocabulary of early algebra, by school level
+  colore: rosso
+  voci:
+    - { titolo: General glossary, url: /glossario-generale/, it: true }
+    - { titolo: Kindergarten and Year 1 glossary, url: /glossario-per-docenti-di-scuola-dellinfanzia-e-prima-primaria/, it: true }
+    - { titolo: MTPAL glossary, url: /glossario-mtpal/, it: true }
+    - { titolo: The glossary system, url: /glossario-aral-generale/, it: true }
+- titolo: Commented transcripts
+  breve: Transcripts
+  descrizione: The methodology of multi-commented classroom diaries
+  colore: arancio
+  voci:
+    - { titolo: The methodology, url: /la-metodologia-2/, it: true }
+    - { titolo: Diaries and microdiaries, url: /diari-2/, it: true }
+    - { titolo: Diaries 2022/2023, url: /diari-progetto-aral-20222023/, it: true }
+    - { titolo: Diaries 2023/2024, url: /diari-progetto-aral-20232024/, it: true }
+- titolo: Early Algebra curriculum
+  breve: Curriculum
+  descrizione: A vertical curriculum from age 5 to 14
+  colore: verde
+  voci:
+    - { titolo: The curriculum, url: /curricolo/, it: true }
+    - { titolo: Competences and problems, url: /parte-3/, it: true }
+    - { titolo: Competence assessment tests, url: /parte-4-20132014/, it: true }
+- titolo: Problems
+  breve: Problems
+  descrizione: Standard and non-standard problems in the classroom
+  colore: giallo
+  voci:
+    - { titolo: Introduction, url: /introduzione/, it: true }
+    - { titolo: Guide for teachers, url: /guida-per-i-docenti/, it: true }
+    - { titolo: Standard vs non-standard, url: /standard-vs-non-standard/, it: true }
+- titolo: Study area
+  breve: Study
+  descrizione: Publications, presentations, videos and images
+  colore: celeste
+  voci:
+    - { titolo: Publications in English, url: /area-italiana-prova/area-inglese-prova/ }
+    - { titolo: ArAl Teaching Units in English, url: /2016/01/15/aral-units/ }
+    - { titolo: FAQ, url: /faq-2/, it: true }
+    - { titolo: Further reading, url: /approfondimenti/, it: true }
+    - { titolo: PowerPoint presentations, url: /1-presentazioni-powerpoint/, it: true }
+    - { titolo: Video lessons, url: /lezioni-in-video/, it: true }
+    - { titolo: Gallery, url: /immagini/, it: true }
+- titolo: Projects
+  breve: Projects
+  descrizione: The experimental projects born within ArAl
+  colore: blu
+  voci:
+    - { titolo: ArAl-DaD / DDI project, url: /manifesto-del-progetto-aral-ddi-ex-dad/, it: true }
+    - { titolo: ArAl 2.0, url: /aral-2-0/, it: true }
+    - { titolo: MatematOchetta, url: /matematochetta-2/, it: true }
+    - { titolo: Minivideo, url: /progetto-minivideo/, it: true }
+    - { titolo: Online Training Paths, url: /percorsi-di-formazione-in-rete-pfr/, it: true }
+    - { titolo: MTPAL, url: /progetto-mtpal-2/, it: true }

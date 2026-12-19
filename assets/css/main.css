@@ -66,6 +66,11 @@ h1, h2, h3, h4 { font-family: var(--titoli); color: var(--notte); line-height: 1
 .menu-cerca { display: flex; align-items: center; gap: .4rem; padding: .5rem .85rem; border-radius: 999px; background: var(--notte); color: #fff; text-decoration: none; font: 500 .9rem var(--titoli); }
 .menu-cerca:hover { background: var(--notte-2); color: #fff; }
 .menu-cerca svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; }
+.menu-lingua { display: flex; align-items: center; justify-content: center; min-width: 2.6rem; padding: .45rem .6rem; border-radius: 999px; border: 2px solid var(--notte); color: var(--notte); text-decoration: none; font: 600 .85rem var(--titoli); letter-spacing: .04em; }
+.menu-lingua:hover { background: var(--notte); color: #fff; }
+.solo-it { display: inline-block; margin-left: .3rem; padding: 0 .3rem; border-radius: 4px; background: var(--tinta); color: var(--tenue); font: 600 .65rem/1.5 var(--titoli); letter-spacing: .04em; vertical-align: .15em; }
+.scheda-sezione li a .solo-it { margin-right: auto; align-self: center; }
+.piede .solo-it { background: rgba(255, 255, 255, .12); color: #C9CBE0; }
 .menu-apri { display: none; }
 
 @media (max-width: 1220px) {
@@ -83,6 +88,7 @@ h1, h2, h3, h4 { font-family: var(--titoli); color: var(--notte); line-height: 1
   .menu-gruppo, .menu-link { width: 100%; justify-content: space-between; padding: .8rem .5rem; font-size: 1.05rem; }
   .menu-sotto { position: static; box-shadow: none; border: 0; border-left: 3px solid var(--accento); border-radius: 0; margin: 0 0 .5rem .5rem; padding: .2rem 0 .2rem .5rem; }
   .menu-cerca { justify-content: center; margin-top: .5rem; padding: .8rem; }
+  .menu-lingua { margin-top: .5rem; padding: .7rem; }
 }
 
 /* ---------- pulsanti ed etichette ---------- */
@@ -155,12 +161,16 @@ h1, h2, h3, h4 { font-family: var(--titoli); color: var(--notte); line-height: 1
 .evidenza { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.25rem; }
 .scheda { display: flex; flex-direction: column; background: #fff; border-radius: var(--raggio); overflow: hidden; text-decoration: none; color: var(--testo); box-shadow: var(--ombra); transition: transform .2s, box-shadow .2s; }
 .scheda:hover { transform: translateY(-3px); box-shadow: 0 2px 4px rgba(19, 23, 74, .08), 0 16px 36px rgba(19, 23, 74, .12); color: var(--testo); }
-.scheda-img { display: grid; place-items: center; aspect-ratio: 4/3; background: var(--tinta); padding: 1rem; }
+.scheda-img { display: grid; place-items: center; aspect-ratio: 4/3; background: #fff; padding: 1rem; border-bottom: 1px solid var(--linea); }
 .scheda-img img { max-height: 100%; object-fit: contain; border-radius: 6px; }
 .scheda-corpo { display: flex; flex-direction: column; gap: .3rem; padding: 1rem 1.2rem 1.3rem; font-size: .98rem; line-height: 1.45; }
 .scheda-corpo strong { font: 600 1.1rem var(--titoli); color: var(--notte); }
 .scheda-larga { grid-column: 1 / -1; flex-direction: row; align-items: center; }
-.scheda-larga .scheda-img { aspect-ratio: auto; flex: 1.4; padding: 2rem; background: #fff; }
+.scheda-larga .scheda-img { aspect-ratio: auto; flex: 2; padding: 2rem; background: #fff; border-bottom: 0; }
+/* due immagini affiancate alla stessa altezza (trenino + Logonumeri): l'altezza segue la larghezza del riquadro.
+   --rapporto = somma dei rapporti larghezza/altezza delle due immagini (trenino 1400x305 = 4.6, Logonumeri 1) */
+.scheda-img-doppia { --rapporto: 5.6; container-type: inline-size; display: flex; justify-content: center; align-items: center; gap: 1.5rem; }
+.scheda-img-doppia img { height: min(140px, calc((100cqw - 1.5rem) / var(--rapporto))); width: auto; max-height: none; border-radius: 0; }
 .scheda-larga .scheda-corpo { flex: 1; padding: 2rem; }
 .scheda-larga .scheda-corpo strong { font-size: 1.5rem; }
 @media (max-width: 980px) { .evidenza { grid-template-columns: repeat(2, 1fr); } }

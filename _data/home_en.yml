@@ -1,0 +1,35 @@
+# Texts and featured boxes of the English home (/en/). Editable from the panel: "Home page".
+aggiornamento: September 2026
+titolo: Paths in arithmetic to foster pre-algebraic thinking
+sottotitolo: Early algebra from kindergarten to lower secondary school
+intro: |
+  The ArAl project belongs to the theoretical framework known as *early algebra*, an area of research in mathematics education that promotes the teaching of arithmetic from an algebraic perspective from the first years of primary school, or even from kindergarten.
+
+  Early algebra holds that the main cognitive obstacles lie in the pre-algebraic field, and that many of them arise in unexpected ways in arithmetic contexts. Later on they often become insurmountable conceptual obstacles to the development of algebraic thinking: students who are not aware of arithmetic procedures and of how they arise have no conceptual basis on which to build their algebraic knowledge.
+
+  Unlike traditional mathematics teaching, where students meet algebra at the end of lower secondary school, early algebra aims to show *that it is possible, and effective, to introduce algebraic thinking much earlier, so as to help pupils build solid foundations for understanding the meaning of algebraic objects and processes.*
+
+  Pre-algebraic thinking therefore means developing a mental attitude that fosters the approach to *generalisation*, by enhancing awareness of processes and of their objectification through reflection on similarities and differences.
+evidenza:
+  - titolo: ArAl-DDI Project
+    testo: The manifesto and materials of the former ArAl-DaD Project for integrated digital teaching (in Italian).
+    immagine: /assets/img/evidenza/trenino.png
+    immagine2: /assets/img/logonumeri.svg
+    url: /manifesto-del-progetto-aral-ddi-ex-dad/
+    largo: true
+  - titolo: The ArAl books
+    testo: "G. Navarra (2022). Aritmetica e Algebra. Un percorso intrecciato dai 5 ai 14 anni (Arithmetic and Algebra: an intertwined path from age 5 to 14). In Italian."
+    immagine: /assets/img/evidenza/testi-aral.jpg
+    url: /2023/12/04/10755/
+  - titolo: Mathematics and relational thinking
+    testo: G. Navarra, M.G. Della Picca, A. Traverso (2023). An educational path for primary school. In Italian.
+    immagine: /assets/img/evidenza/mpr.jpg
+    url: /2023/12/04/g-navarra-m-g-della-picca-a-traverso-2023-matematica-e-pensiero-relazionale-un-percorso-educativo-per-la-scuola-primaria-classe-prima-sintab-edizioni-sulmona-aq/
+  - titolo: The ArAl materials
+    testo: The UGUALE (EQUAL) cards. Five decks and seven games with Zezè and Rino, seed collectors. In Italian.
+    immagine: /assets/img/evidenza/carte-uguale.jpg
+    url: /2024/12/20/le-carte-uguale/
+  - titolo: The ArAl Series in English
+    testo: The Theoretical Frame, the Glossary and the Teaching Units translated into English.
+    immagine: /assets/img/logonumeri.svg
+    url: /2016/01/15/aral-units/

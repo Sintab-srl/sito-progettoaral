@@ -1,19 +1,25 @@
+{%- include lingua.html -%}
 <!DOCTYPE html>
-<html lang="it">
+<html lang="{{ lang }}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  {%- assign titolo = page.title | default: site.title -%}
-  <title>{% if page.title and page.url != "/" %}{{ page.title | strip_html }} – {{ site.title }}{% else %}{{ site.title }} – Percorsi nell'aritmetica per favorire il pensiero prealgebrico{% endif %}</title>
+  {%- assign titolo = page.title | default: t.nome -%}
+  <title>{% if page.title and page.layout != "home" %}{{ page.title | strip_html }} – {{ t.nome }}{% else %}{{ t.nome }} – {{ t.sottotitolo }}{% endif %}</title>
   {%- assign descr = page.description | default: page.content | strip_html | normalize_whitespace | truncate: 160 -%}
-  {%- if page.url == "/" or descr == "" %}{% assign descr = site.description %}{% endif %}
+  {%- if page.layout == "home" or descr == "" %}{% assign descr = t.descrizione %}{% endif %}
   <meta name="description" content="{{ descr | escape }}">
   <link rel="canonical" href="{{ page.url | absolute_url }}">
   <meta property="og:title" content="{{ titolo | strip_html | escape }}">
   <meta property="og:description" content="{{ descr | escape }}">
   <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <meta property="og:locale" content="{{ t.og_locale }}">
   <meta property="og:type" content="{% if page.layout == 'articolo' %}article{% else %}website{% endif %}">
   <meta property="og:image" content="{{ page.image | default: '/assets/img/og-aral.png' | absolute_url }}">
+  {%- if traduzione %}
+  <link rel="alternate" hreflang="{{ lang }}" href="{{ page.url | absolute_url }}">
+  <link rel="alternate" hreflang="{{ t.altra.lang }}" href="{{ traduzione | absolute_url }}">
+  {%- endif %}
   <meta name="theme-color" content="#13174A">
   <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="/assets/img/favicon-32.png" sizes="32x32">
@@ -24,7 +30,7 @@
   <script src="/assets/js/menu.js" defer></script>
 </head>
 <body>
-  <a class="salta" href="#contenuto">Vai al contenuto</a>
+  <a class="salta" href="#contenuto">{{ t.salta }}</a>
   {% include header.html %}
   <main id="contenuto">{{ content }}</main>
   {% include footer.html %}
