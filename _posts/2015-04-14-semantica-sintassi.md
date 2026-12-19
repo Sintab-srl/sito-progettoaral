@@ -2,6 +2,7 @@
 title: "Semantica / sintassi"
 date: "2015-04-14 09:23:04 +0200"
 categories: []
+ref: glossario-semantica-sintassi
 ---
 Come ogni linguaggio, anche quello matematico possiede una sua grammatica, ossia un insieme di convenzioni che consente di costruire correttamente delle frasi matematiche (3+4, n<5, (u+v):8 sono esempi di frasi matematiche ove i segni ‘+’, ‘:’, ‘<’ svolgono il ruolo che i predicati svolgono in una lingua.\
 Sono sintatticamente scorrette frasi come ‘9++6=15’ o la classica catena di operazioni aggiunte una di seguito all’altra del tipo ‘5+3=8:2=4+16=20’.\

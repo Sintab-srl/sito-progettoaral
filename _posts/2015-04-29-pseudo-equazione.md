@@ -2,6 +2,7 @@
 title: "Pseudo equazione, equazione ibrida"
 date: "2015-04-29 11:53:57 +0200"
 categories: []
+ref: glossario-pseudo-equazione
 ---
 Assieme ad *equazione ibrida*, è un termine coniato dal ricercatore J. T. Da Rocha Falcão per indicare i modi nei quali alunni di 8–10 anni non ancora introdotti all’algebra risolvono dei problemi algebrici grazie alle suggestioni indotte da una preventiva [rappresentazione](/2015/04/26/rappresentazione-2/ "Rappresentazione") che può essere spontanea oppure – più frequentemente – opportunamente indotta dall’insegnante. La soluzione del problema è ottenuta attraverso l’elaborazione di equazioni ibride, nelle quali coesistono linguaggio naturale, linguaggio iconico e operatori formali matematici.\
 Naturalmente le pseudo equazioni non vengono manipolate dagli alunni in modo algebrico, in quanto il loro scopo è di servire soltanto da guida nell’individuazione delle operazioni aritmetiche da eseguire.\

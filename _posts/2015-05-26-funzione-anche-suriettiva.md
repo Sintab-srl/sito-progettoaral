@@ -2,6 +2,7 @@
 title: "Funzione (anche: Biunivoca, Funzionale, Funzione invertibile, Iniettiva, Suriettiva)"
 date: "2015-05-26 17:00:59 +0200"
 categories: []
+ref: glossario-funzione-anche-suriettiva
 ---
 Una funzione di un insieme A in un insieme B è una particolare relazione che ad ogni elemento di A fa corrispondere un solo elemento di B. Facendo riferimento alla rappresentazione sagittale ciò significa che da ogni elemento di A parte una sola freccia verso B e nella rappresentazione cartesiana ogni parallela all’asse delle y incontra il grafico in un solo punto.\
 Per favorire il passaggio dalle relazioni alle funzioni, si utilizza per le funzioni il termine relazioni funzionali come è evidente dalla lettura dell’[Unità 9 della Collana ArAl](https://).\

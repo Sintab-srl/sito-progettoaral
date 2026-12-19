@@ -2,6 +2,7 @@
 title: "Collettivo (anche Condividere, Confronto, Discussione, Mediazione sociale, Sociale))"
 date: "2015-07-21 11:55:44 +0200"
 categories: []
+ref: glossario-condividere-anche-collettivo-confronto-discussione
 ---
 Attività collettive che comportano la [verbalizzazione](/2013/03/04/verbalizzare-verbalizzazione/) e l’a[rgomentazione](/2015/07/21/argomentare-argomentazione/) favoriscono l’apprendimento. L’efficacia di queste attività si manifesta sia attraverso il segno (scritture, disegni) – e quindi attraverso la produzione di [protocolli](/2015/05/01/protocollo-2/) – che, in modi altrettanto importanti, attraverso la discussione. Ad esempio: la discussione attorno alla soluzione collettiva di un problema o sul confronto fra strategie elaborate dai singoli o dai gruppi, oppure su temi generali come ‘Cosa vuol dire per voi ‘che va all’infinito’? o ‘Sapete spiegarmi cos’è questa cosa che abbiamo chiamato ‘successione‘?’.\
 Queste attività stimolano la capacità di ascoltare, collaborare, argomentare, misurarsi con i propri ostacoli e correggersi: di pervenire, cioè, ad una costruzione di conoscenze condivise che sia il risultato di una mediazione sociale.\

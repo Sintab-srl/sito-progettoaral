@@ -2,6 +2,7 @@
 title: "Istituzionalizzazione delle conoscenze"
 date: "2015-05-25 18:46:24 +0200"
 categories: []
+ref: glossario-istituzionalizzazione-delle-conoscenze
 ---
 Nella teoria delle situazioni didattiche di G. Brousseau l’istituzionalizzazione delle conoscenze rappresenta quel processo che avviene quando l’insegnante cerca di collegare il lavoro costruttivo degli allievi – e quindi le conoscenze alle quali essi sono giunti risolvendo problemi, formulando e verificando ipotesi, ecc – al sapere disciplinare che costituisce l’obiettivo delle attività svolte in classe.\
 Il collegamento viene fatto curando in particolare:\

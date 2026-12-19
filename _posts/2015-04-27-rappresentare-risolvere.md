@@ -2,6 +2,7 @@
 title: "Rappresentare / risolvere (anche Soluzione)"
 date: "2015-04-27 15:41:04 +0200"
 categories: []
+ref: glossario-rappresentare-risolvere
 ---
 È una delle dualità principali nel quadro teorico del progetto ArAl. Risolvere un problema significa puntare all’individuazione del [prodotto](/2015/05/02/processo-prodotto/ "Processo / prodotto"), cioè delle operazioni che consentono di individuare un risultato. Rappresentare un problema significa puntare all’individuazione del [processo](/2015/05/02/processo-prodotto/ "Processo / prodotto"), cioè delle scritture che consentono di esplicitare in linguaggio matematico le relazioni fra gli elementi del problema. Nel primo caso si privilegia il punto di vista [procedurale](/2015/05/03/procedurale/ "Procedurale"), nel secondo quello [relazionale](/2015/04/22/relazionale/ "Relazionale").\
 Questo è un concetto basilare per comprendere il passaggio da un modo di pensare aritmetico ad un modo di pensare algebrico ed è presente in tutte le [Unità della Collana ArAl](http://www.pitagoragroup.it/pited/progettoARAL.html); i testi dei problemi che vi compaiono hanno costantemente in evidenza la consegna ‘[Rappresenta](/2015/04/26/rappresentazione-2/ "Rappresentazione")’ spesso accompagnata dalla specificazione ‘per [Brioshi](/2015/07/21/brioshi/ "Brioshi")’, proprio per sottolineare che il problema va [tradotto](/2015/04/04/tradurre-traduzione/ "Tradurre / traduzione") in linguaggio matematico e che deve essere allontanata la preoccupazione della ricerca di operazioni.\

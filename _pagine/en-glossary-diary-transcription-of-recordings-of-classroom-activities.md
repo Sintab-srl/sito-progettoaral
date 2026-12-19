@@ -1,0 +1,14 @@
+---
+title: "Diary (transcription of recordings of classroom activities)"
+permalink: "/en/glossary/diary-transcription-of-recordings-of-classroom-activities/"
+lang: en
+ref: glossario-diario-trascrizione-di-registrazioni-di-attivita-di-classe
+sezione_di: /en/general-glossary/
+---
+The diaries represent a fundamental analysis instrument in the teaching/learning process of the ArAl project. They are compiled by the class teachers and register the experimental activities step by step as they are presented in class, together with the discussions and the written protocols, the surprises and the mistakes. They are then reprocessed in Word format by the researchers and submitted to the evaluation of the experimenting teachers; at the end of the school year they are discussed within the GREM group and organised into Units that are tested on the classes which participate in the project. After this trial, the Units are processed one more time and enriched with significant parts taken from the new diaries, and offered outside the ArAl workgroup.
+
+When the teacher writes the diary – which must be the transcription of an audio recording, otherwise it is too ‘polluted’ if it is simply a report of notes taken on the fly – they are no longer a ‘simple’ teacher, but move to a different level. Their class (of which they know everything – the pupils’ personalities, the methods and tools used in carrying out the activity, the non-verbal languages used while the pupils explain) is no longer only ‘theirs’, but shifts towards a broader dimension that involves the researchers, many other teachers belonging to the same school or to other schools (who might be interested in their diaries because they are engaged in similar activities), and so on. In other words, the author becomes an experimenting teacher and their diaries acquire importance at a scientific level.
+
+When writing the diary, the author should detach themselves from the activity and adopt the perspective of critically rereading what happened in class. The diary is not only a ‘narration’, but should become above all – even before the comments of others – an object of self-training. On the other hand, it is precisely being part of such an articulated framework that gives meaning to investing time and intellectual energy in recording lessons, writing diaries, reflecting on the Comments and possibly replying to them, writing one’s own, and comparing one’s diaries with those of other teachers/experimenters/researchers. In this sense, the pupils’ protocols (or at least a selection of them) are useful documentation for all this to be achieved.
+
+*From [The Theoretical Frame and The Glossary](/wp-content/uploads/2016/01/001052_theoryglossary.pdf) (ArAl Project, 2003); the parts added later are translated from the current Italian entry.*

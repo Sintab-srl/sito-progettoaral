@@ -2,6 +2,7 @@
 title: "Processo / prodotto (anche: Risultato)"
 date: "2015-05-02 18:27:26 +0200"
 categories: []
+ref: glossario-processo-prodotto
 ---
 È, assieme a rappresentare / risolvere, una delle dualità fondamentali nell’impostazione teorica del Progetto ArAl. La rappresentazione del processo mette in luce le relazioni fra gli enti in gioco, ne costituisce una traduzione in linguaggio matematico. Il prodotto è l’atto finale del processo, e spesso la sua sinteticità lascia intendere ben poco del modo in cui esso è stato raggiunto.\
 Questa dualità è così collegata ad un’altra dualità che vede la trasparenza del processo contrapposta all’opacità del prodotto. Le due componenti sono comunque, in matematica, aspetti della stessa medaglia; 8×2+5, ad esempio, può essere concepito sia come processo di calcolo che come numero. È importante che gli alunni capiscano che esistono questi due punti di vista e imparino a distinguerli. Molto spesso invece essi trovano poco spazio nella didattica tradizionale della matematica, e l’attenzione dei docenti è rivolta soprattutto agli aspetti operativi, risolutori di un problema, legati alle operazioni e al risultato. Trascurare gli aspetti concettuali legati al processo significa perdere una delle occasioni più significative per favorire lo sviluppo del pensiero algebrico. Per esempio, portare gradualmente gli alunni a vedere la scrittura n×2+1:\

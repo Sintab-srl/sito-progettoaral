@@ -2,6 +2,7 @@
 title: "Protocollo"
 date: "2015-05-01 15:27:39 +0200"
 categories: []
+ref: glossario-protocollo-2
 ---
 È un termine ormai molto diffuso – mutuato dalla ricerca in didattica della matematica – col quale si indica la produzione scritta di uno studente in relazione ad una determinata consegna.\
 Il riferimento vagamente notarile trae la sua origine probabilmente dal fatto che nel protocollo lo studente registra ragionamenti, procedure, ipotesi attraverso i quali illustra la sua risposta. Va sottolineato però che un protocollo può essere più o meno significativo a seconda non solo delle capacità e delle conoscenze dell’alunno, ma anche della natura della consegna e delle caratteristiche del [contratto didattico](/2015/07/21/contratto-didattico-3/ "Contratto didattico") soggiacente.\

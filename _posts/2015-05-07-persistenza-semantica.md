@@ -2,6 +2,7 @@
 title: "Persistenza semantica"
 date: "2015-05-07 15:10:18 +0200"
 categories: []
+ref: glossario-persistenza-semantica
 ---
 Abbiamo chiamato in questo modo un fraintendimento legato all’uso dei simboli nel linguaggio matematico, frequente nelle fasi iniziali della costruzione del linguaggio algebrico.\
 Si manifesta soprattutto (per esempio in attività di approccio all’equazione, [Unità 6](http://www.pitagoragroup.it/pited/Aral%206.htm#navarra%20unit%C3%A0%206)) quando gli alunni si ‘affezionano’ a simboli iconici per rappresentare quantità sconosciute in situazioni problematiche nelle quali compaiono scatole, bustine, cassette, confezioni, pacchetti, e così via (nomi assimilabili a quelli che in lin-guistica sono definiti collettivi).\

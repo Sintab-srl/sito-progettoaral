@@ -2,6 +2,7 @@
 title: "Sagittale (rappresentazione)"
 date: "2015-04-17 16:44:30 +0200"
 categories: []
+ref: glossario-sagittale-rappresentazione
 ---
 Si parla di [rappresentazione](/2015/04/26/rappresentazione-2/ "Rappresentazione") sagittale quando vengono utilizzate le frecce.\
 Tale genere di rappresentazione si è molto diffusa con l’introduzione dell’insiemistica e *solitamente viene utilizzata per rappresentare corrispondenze di un insieme in un altro*. Ad esempio: considerato un insieme di bambini e uno di nomi, la freccia con su scritto ‘ad ogni bambino il proprio nome’ rappresenta l’insieme delle coppie che verificano la corrispondenza in questione.\

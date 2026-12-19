@@ -2,6 +2,7 @@
 title: "Codifica formale (messa in formula)"
 date: "2015-07-21 08:10:27 +0200"
 categories: []
+ref: glossario-codifica-formale-messa-in-formula
 ---
 È l’atto di traduzione dal linguaggio naturale al linguaggio algebrico di relazioni tra i dati (noti o incogniti) in una situazione problematica.\
 Gli aspetti più delicati in tale processo consistono:\

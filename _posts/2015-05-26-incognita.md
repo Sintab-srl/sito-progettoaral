@@ -2,6 +2,7 @@
 title: "Incognita"
 date: "2015-05-26 16:30:38 +0200"
 categories: []
+ref: glossario-incognita
 ---
 È normale che gli alunni incontrino sin dalla seconda primaria frasi aperte che comportano l’individuazione di un elemento mancante in una relazione d’uguaglianza tra due termini ove uno è espresso attraverso un’operazione. Il simbolo più frequente in questi casi è la casella da riempire. Simboli sostitutivi di numeri compaiono quindi molto presto nel consueto panorama matematico della scuola primaria ma gli alunni non agiscono su di essi, li usano come supporti statici.\
 Da un altro punto di vista, analizzando i protocolli di insegnanti di scuola primaria partecipanti al progetto ArAl impegnati nella soluzione di problemi algebrici, si è potuto osservare una caratteristica comune a molti di essi: introducono sì dei simboli iconici al posto delle quantità sconosciute, però non come [rappresentazioni](/2015/04/26/rappresentazione-2/ "Rappresentazione") di quantità incognite, ma come supporto per la visualizzazione della situazione, spesso fortemente connotati sul piano espressivo – cesti di fiori, bambini, sacchetti – come una sorta di rimando semantico, un promemoria.\

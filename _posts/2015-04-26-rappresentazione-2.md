@@ -2,6 +2,7 @@
 title: "Rappresentazione (anche: Registro rappresentativo)"
 date: "2015-04-26 14:02:15 +0200"
 categories: []
+ref: glossario-rappresentazione-2
 ---
 I concetti matematici nascono da astrazioni, seppure attraverso esperienze percettive. Tuttavia, per fondarli – anche a livello elementare – è necessario fare uso di strumenti rappresentativi. Le rappresentazioni in matematica hanno dunque una funzione di supporto, esplicativa e chiarificatrice, nella costruzione dei concetti.\
 Esistono rappresentazioni interne, che corrispondono alle immagini mentali intorno alle quali si formano e si articolano i concetti. Accanto ad esse, un ruolo importantissimo viene svolto dalle rappresentazioni esterne, allocuzione con cui intendiamo l’insieme delle forme rappresentative di ogni genere (linguistiche, grafiche, iconiche, ecc.) delle quali ci serviamo per mediare i concetti matematici.\

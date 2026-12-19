@@ -2,6 +2,7 @@
 title: "Indeterminata"
 date: "2015-05-26 16:00:18 +0200"
 categories: []
+ref: glossario-indeterminata-2
 ---
 È una denominazione antica che affonda le sue radici nel periodo un cui si iniziarono ad utilizzare le [lettere](http://progettoaral.wordpress.com/2013/03/06/lettera-uso-della/ "Lettera (uso della)") nella generalizzazione di situazioni problematiche e a [rappresentare](/2015/04/26/rappresentazione-2/ "Rappresentazione") attraverso un problema una intera classe di problemi.\
 L’idea seguita è consistita nell’oscurare gli specifici valori dei dati indicandoli con una lettera, che veniva cosi a rappresentare un numero qualsiasi, non determinato appunto, possibile valore del dato.\

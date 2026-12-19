@@ -2,6 +2,7 @@
 title: "Microsituazioni e microdecisioni"
 date: "2015-05-16 17:00:47 +0200"
 categories: []
+ref: glossario-microsituazioni-e-microdecisioni
 ---
 Il vertiginoso incremento della ricerca scientifica e tecnologica sta producendo il bisogno di una educazione matematica diversa proiettata verso *la modellizzazione* e *il problem solving*, aperta all’argomentazione e al lavoro cooperativo in classe. Ciò sta determinando un mutamento *in direzione socio-costruttivista* delle concezioni sulla matematica da insegnare e delle relative modalità didattiche sin dalla scuola primaria, dove si forma l’immagine della disciplina.\
 La prospettiva è quella di [devolvere](/2015/07/21/devoluzione-2/ "Devoluzione") agli allievi l’esplorazione di situazioni problematiche opportunamente costruite dalle quali, attraverso la discussione e la riflessione sui processi, possano emergere le conoscenze matematiche e si possano costruire solide premesse per la loro oggettivazione.\

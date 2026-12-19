@@ -2,6 +2,7 @@
 title: "Partigiana (lettura del testo)"
 date: "2015-05-08 10:35:31 +0200"
 categories: []
+ref: glossario-partigiana-lettura-del-testo
 ---
 Definiamo lettura partigiana di un testo quella che un lettore fa seguendo il suo intuito e la sua prefigurazione della situazione, selezionando parti del testo per lui dominanti che in qualche modo gli appaiono comprensibili e a cui si aggrappa, ma trascurandone altre che apportano altri importanti indicazioni per la chiarificazione dei significati in gioco.\
 In questi casi l’alunno non sa attribuire un significato alla frase che sta leggendo (scritta in linguaggio naturale oppure matematico) e la manipola inconsciamente fino a trasformarla in una versione più ‘domestica’ e riconoscibile per lui, ma non fedele e lontana all’originale.\

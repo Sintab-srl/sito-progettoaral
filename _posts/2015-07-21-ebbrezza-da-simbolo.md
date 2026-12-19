@@ -2,6 +2,7 @@
 title: "Ebbrezza da simbolo (anche: Ingenua (scoperta))"
 date: "2015-07-21 07:18:54 +0200"
 categories: []
+ref: glossario-ebbrezza-da-simbolo
 ---
 Abbiamo chiamato in questo modo un atteggiamento frequente negli alunni nel primo approccio con l’algebra che si manifesta in modi diversi, ma che esprime comunque un uso non consapevole delle lettere in matematica.\
 In questi casi la lettera non viene vista come numero ma come *indicatore dell’oggetto rappresentato* (spesso è iniziale del suo nome), come *etichetta* (caso nel quale spesso non è isolata, ma viene inserita in un gruppo di lettere ttalvolta accompagnate da un puntino perché, di fatto, è vista come abbreviazione). Può essere inserita sia al posto di un dato mancante che come simbolo per un dato conosciuto.\

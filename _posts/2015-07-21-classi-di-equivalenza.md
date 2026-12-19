@@ -2,6 +2,7 @@
 title: "Classi di equivalenza"
 date: "2015-07-21 08:15:44 +0200"
 categories: []
+ref: glossario-classi-di-equivalenza
 ---
 Quando è data una relazione di equivalenza su un insieme I, si possono ripartire gli elementi di I in sottoinsiemi, in modo che ogni sottoinsieme contenga solo tutti gli elementi tra loro in relazione. Un tale sottoinsieme prende il nome di *classe di equivalenza*.\
 Più precisamente, poiché ogni elemento è almeno in relazione con se stesso, esso appartiene ad una classe di equivalenza che risulta essere unica. Questo permette di parlare di classe di equivalenza individuata dall’elemento. Preso a appartenente ad I, la classe di equivalenza individuata dall’elemento a è il sottoinsieme di I che contiene a e tutti gli elementi in relazione con a.\

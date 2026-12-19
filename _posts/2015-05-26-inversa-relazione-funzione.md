@@ -2,6 +2,7 @@
 title: "Inversa (relazione, funzione)"
 date: "2015-05-26 15:03:38 +0200"
 categories: []
+ref: glossario-inversa-relazione-funzione
 ---
 Dati due insiemi A e B e una relazione R da A verso B, quando gli insiemi di partenza (A) e di arrivo (B) si scambiano i ruoli le coppie della relazione, invertite, diventano coppie di un’altra relazione che è definita da un predicato diverso dal precedente, ma che mantiene la corrispondenza fra gli stessi elementi dei due insiemi.\
 Ad esempio la relazione definita da A verso B dal predicato: “… è il successivo di …,” invertita diventa la relazione definita da B verso A dal predicato: “… è il precedente di …”.\

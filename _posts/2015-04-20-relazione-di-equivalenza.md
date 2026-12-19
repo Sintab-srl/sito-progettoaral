@@ -2,6 +2,7 @@
 title: "Relazione di equivalenza (anche: Simmetria)"
 date: "2015-04-20 21:25:10 +0200"
 categories: []
+ref: glossario-relazione-di-equivalenza
 ---
 La riflessione sull’uguaglianza, in particolare sull’interpretazione che gli alunni danno del segno di [uguale](/2015/03/01/uguale-segno/ "Uguale (segno)") come operatore direzionale, impone una riflessione sul significato, sulle proprietà e sull’uso delle relazioni di equivalenza. Le [relazioni](/2015/04/21/relaione/ "Relazione") in un insieme possono godere di alcune proprietà; quelle che chiamiamo ‘di equivalenza’, in particolare, godono delle seguenti tre:\
 • proprietà *riflessiva*: ogni elemento dell’insieme è in relazione con sé stesso;\

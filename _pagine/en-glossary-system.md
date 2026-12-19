@@ -5,14 +5,14 @@ lang: en
 ref: glossario-sistema
 ---
 The three **Glossaries** are the keystone of the ArAl project. Together with the [theoretical framework](/wp-content/uploads/2016/01/001052_theoryglossary.pdf)
-they help teachers understand how [approaching arithmetic from an algebraic perspective](/2015/05/06/pre-algebrico-pensiero/ "Pre-algebraic (thought)")
+they help teachers understand how [approaching arithmetic from an algebraic perspective](/en/glossary/pre-algebraic-thought/)
 requires a broad linguistic component, organised around the idea of mathematics as a language, the use of natural language as a
-[mediator](/2015/05/19/mediatore-didattico/ "Didactical mediator") towards [representations](/2015/04/26/rappresentazione-2/ "Representation")
-in algebraic language, and the constant use of [verbalisation](/2013/03/04/verbalizzare-verbalizzazione/ "Verbalising, verbalisation")
-and [argumentation](/2015/07/21/argomentare-argomentazione/ "Argumentation"). In turn, to develop, this linguistic component must rest on an equally
+[mediator](/en/glossary/didactical-mediator/) towards [representations](/en/glossary/representation/)
+in algebraic language, and the constant use of [verbalisation](/en/glossary/verbalising-verbalisation/)
+and [argumentation](/en/glossary/argumentation/). In turn, to develop, this linguistic component must rest on an equally
 solid base of social, educational and psychological assumptions.\
 Teachers must learn to integrate this theoretical scaffolding with the reality of their class and with the
-[micro-decisions they have to take every day in as many micro-situations](/2015/05/16/microsituazioni-e-microdecisioni/ "Micro-situations and micro-decisions").
+[micro-decisions they have to take every day in as many micro-situations](/en/glossary/micro-situations-and-micro-decisions/).
 
 [![Omini](/wp-content/uploads/2013/05/omini.png)](/wp-content/uploads/2013/05/omini.png)
 

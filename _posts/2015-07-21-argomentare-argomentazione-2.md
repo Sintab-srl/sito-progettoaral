@@ -2,6 +2,7 @@
 title: "Argomentare, argomentazione"
 date: "2015-07-21 23:00:02 +0200"
 categories: []
+ref: glossario-argomentare-argomentazione-2
 ---
 Per argomentazione si intende il fornire argomenti, cioè ‘ragioni a favore o contro una determinata tesi’ (Argomentazione in Enciclopedia Einaudi) o ‘l’atto del formare ragioni, fare induzioni, trarre conclusioni, e applicarle al caso in esame’ (Argomentazione in dizionario Webster). La parola argomento indicare ‘ragione o ragioni offerte a favore o contro una proposizione, opinione o misura’ (Webster).\
 Argomenti possono essere espressi verbalmente o per iscritto, mediante dati numerici o rappresentazioni grafiche. In una argomentazione vi può essere la presentazione di varie tesi e la loro verifica o confutazione con semplici ragionamenti, con esempi immediati o con prove sperimentali.\

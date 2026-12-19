@@ -2,6 +2,7 @@
 title: "Mediatore didattico, Metafora (anche: Macchia)"
 date: "2015-05-19 21:53:22 +0200"
 categories: []
+ref: glossario-mediatore-didattico
 ---
 Vengono chiamati mediatori didattici tutti quegli strumenti che aiutano l’alunno nei momenti spesso difficili in cui si accosta a nuove conoscenze. In molti casi sono (o dovrebbero essere) un frutto spontaneo della creatività dell’insegnante, e sono comunque parte integrante di un qualsiasi processo educativo. Il ruolo del mediatore è quello di traghettare da un campo d’esperienza familiare ad uno sconosciuto attraverso l’esplorazione di elementi percepibili come comuni sia alla situazione di partenza che a quella d’arrivo. Ad esempio, nel progetto ArAl, importanti elementi di mediazione sono:\
 • l’analogia con situazioni tipiche del linguaggio naturale (ad esempio la molteplicità di rappresentazioni con cui un numero può essere [denotato](/2015/04/13/senso-connotazione-denotazione-2/ "Senso (connotazione) / denotazione") al di là di quella [canonica](/2015/07/21/canonica-non-canonica-rappresentazione-forma/ "Canonica / non canonica (rappresentazione, forma)"), così come ciascun individuo può essere denotato, oltre che dal nome proprio, da una miriade di locuzioni che tengono conto delle relazioni di parentela, amicizia, lavoro, etc in cui è coinvolto) (vedi in particolare l’[Unità 1: Brioshi e l’approccio al codice algebrico](http://www.pitagoragroup.it/pited/Aral%201.htm#navarra%20unit%C3%A0%201));\

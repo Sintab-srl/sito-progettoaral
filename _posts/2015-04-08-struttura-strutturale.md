@@ -2,6 +2,7 @@
 title: "Struttura, strutturale"
 date: "2015-04-08 21:33:19 +0200"
 categories: []
+ref: glossario-struttura-strutturale
 ---
 La matematica tende ad unificare lo studio di situazioni che presentino in modo più o meno evidente certe somiglianze al di là del contesto in esame, del tipo di elementi coinvolti e dei loro valori numerici. Il riconoscimento di tali somiglianze avviene creando corrispondenze tra gli elementi delle varie situazioni che rispettino le [relazioni](/2015/04/21/relaione/) fra essi; questo processo è proprio del ragionamento per analogia.\
 Quando si riesce a stabilire un tale genere di corrispondenze si dice che le situazioni sono analoghe o che presentano la stessa struttura, o anche che tra esse intercorre una analogia strutturale. Con il termine struttura si intende dunque la rete di relazioni che intercorrono tra gli elementi in gioco in una stessa situazione. Le situazioni sono riconosciute come analoghe quando hanno in comune una tale rete.\

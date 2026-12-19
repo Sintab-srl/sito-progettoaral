@@ -2,6 +2,7 @@
 title: "Descrivere (in linguaggio matematico)"
 date: "2015-07-21 07:35:36 +0200"
 categories: []
+ref: glossario-descrivere-in-linguaggio-matematico-2
 ---
 La parola descrivere indica un’attività con cui, osservando certi enti, ne parliamo, solitamente attraverso il linguaggio naturale. Si può parlare però di enti e di relazioni tra di essi anche utilizzando il linguaggio della Matematica.\
 In questo caso le parole diventano simboli e anche i predicati che esprimono relazioni tra enti si traducono mediante opportuni segni. Ad esempio i predicati ‘essere minore di’ ed ‘essere maggiore di’ sono rappresentati rispettivamente dai simboli ‘<’ e ‘>’.\

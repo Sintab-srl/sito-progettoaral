@@ -2,6 +2,7 @@
 title: "Parafrasi"
 date: "2015-05-09 10:25:26 +0200"
 categories: []
+ref: glossario-parafrasi
 ---
 In linguistica la parafrasi è la riformulazione del significato di una locuzione o di una frase con l’intento di rendere più chiara l’espressione parafrasata. La ricerca nell’ambito dell’educazione matematica ha posto in evidenza con crescente forza le relazioni fra la capacità di parafrasare correttamente un testo e quella di tradurlo algebricamente in modo corretto. Naturalmente il presupposto è che la parafrasi lasci inalterato il senso della frase e aiuti ad individuare la sua struttura logica, quella che consentirà, una volta compresa, di avviare il processo di rappresentazione della situazione problematica attraverso una traduzione fra linguaggi.\
 Il ruolo della parafrasi è fondamentale quando si affronta la matematica come linguaggio, soprattutto perché la parafrasi impone di ridistribuire i componenti della frase originale mantenendo (o addirittura esaltando) le relazioni che li collegano.\

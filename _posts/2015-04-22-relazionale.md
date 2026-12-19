@@ -2,6 +2,7 @@
 title: "Relazionale (pensiero, lettura, aspetto)"
 date: "2015-04-22 17:42:32 +0200"
 categories: []
+ref: glossario-relazionale
 ---
 Si parla di lettura relazionale di una frase del linguaggio matematico quando l’attenzione è puntata non tanto sugli enti in gioco, quanto sul tipo di relazione esistente tra essi. La lettura di un’equazione, ad esempio, costituisce un momento importante per una visione relazionale delle scritture (v. [Unità 6: Dalla bilancia alla equazione](http://www.pitagoragroup.it/pited/Aral%206.htm#navarra%20unit%C3%A0%206)). Consideriamo i due seguenti problemi:
 

@@ -2,6 +2,7 @@
 title: "Canonica / non canonica (rappresentazione, forma) (anche: nome)"
 date: "2015-07-21 08:25:35 +0200"
 categories: []
+ref: glossario-canonica-non-canonica-rappresentazione-forma
 ---
 Pensare un numero significa, per chiunque, pensare ad una certa quantità espressa mediante la rappresentazione posizionale in base 10. Se la quantità è minore di dieci essa è rappresentata da una delle cifre 0; 1, …; 9, se è maggiore di dieci essa è rappresentata da una stringa di cifre ciascuna indicanti, da destra a sinistra, rispettivamente il numero delle unità, decine, centinaia, etc, di cui il numero è composto. Questa rappresentazione dà anche nome al numero ad esempio 134 si chiama centotrentaquattro ed è per questo che è detta canonica.\
 Un numero tuttavia può essere rappresentato in una miriade di altri modi, e non solo attraverso un cambiamento della base nella rappresentazione posizionale, ma da una qualsiasi espressione che lo abbia come suo risultato. Ovviamente ogni rappresentazione avrà un suo determinato senso proprio del processo soggiacente o dell’ambito numerico di riferimento ad esempio le scritture 2; 2,00; 4/2; +2, rappresentano tutte il numero 2.\

@@ -2,6 +2,7 @@
 title: "Validazione"
 date: "2013-03-05 13:46:54 +0100"
 categories: []
+ref: glossario-validazione
 ---
 E’ un costrutto teorico della Teoria delle situazioni di Guy Brousseau (medaglia Klein 2003).\
 E’ un processo di grande importanza che l’insegnante adotta e segue per raggiungere la convinzione che *un certo risultato ottenuto risponda davvero ai requisiti esplicitamente messi in campo.*\
