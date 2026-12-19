@@ -7,6 +7,7 @@ ref: visita-guidata
 Diamo a docenti di matematica che non conoscano l’early algebra, e a docenti dell’area letteraria che siano interessati a questi argomenti, alcuni suggerimenti per una prima possibile navigazione.
 
 ## Per livelli di scuola:
+{: .a-capo}
 
 ### Sono insegnante nella scuola dell’infanzia
 

@@ -218,6 +218,7 @@ h1, h2, h3, h4 { font-family: var(--titoli); color: var(--notte); line-height: 1
 .prosa img { border-radius: 8px; }
 .prosa img.a-sinistra { float: left; margin: .3rem 1.5rem 1rem 0; max-width: 45%; }
 .prosa img.a-destra { float: right; margin: .3rem 0 1rem 1.5rem; max-width: 45%; }
+.prosa .a-capo { clear: both; }   /* titolo che riparte sotto un'immagine affiancata: {: .a-capo} dopo il titolo */
 .prosa::after { content: ""; display: block; clear: both; }
 .prosa table { width: 100%; border-collapse: collapse; margin: 1.5rem 0; font-size: 1rem; display: block; overflow-x: auto; }
 .prosa th, .prosa td { border: 1px solid var(--linea); padding: .5rem .75rem; text-align: left; vertical-align: top; background: #fff; }
@@ -226,6 +227,33 @@ h1, h2, h3, h4 { font-family: var(--titoli); color: var(--notte); line-height: 1
 .prosa details { margin: 1.25rem 0; background: #fff; border: 1px solid var(--linea); border-radius: 12px; padding: .25rem 1.25rem; }
 .prosa summary { cursor: pointer; font: 500 1.05rem var(--titoli); color: var(--notte); padding: .7rem 0; }
 .prosa details[open] summary { border-bottom: 1px solid var(--linea); margin-bottom: 1rem; }
+
+/* Cronologia (es. Storia del progetto): elenco Markdown seguito da {: .cronologia};
+   ogni voce comincia con l'anno in grassetto, i decenni sono voci "- {: .decennio} Anni 2000".
+   La linea va dall'azzurro (passato) al blu notte (oggi); scorrendo si riempie e i punti si accendono. */
+.prosa .cronologia { --asse: 1rem; --rientro: 2.4rem; list-style: none; position: relative; margin: 2rem 0 2.5rem; padding: 0 0 0 var(--rientro); }
+.prosa .cronologia::before, .prosa .cronologia::after { content: ""; position: absolute; left: var(--asse); top: .6rem; bottom: .6rem; width: 4px; margin-left: -2px; border-radius: 4px; }
+.prosa .cronologia::before { background: var(--linea); }
+.prosa .cronologia::after { background: linear-gradient(var(--celeste), var(--blu) 55%, var(--notte)); transform-origin: top; }
+.prosa .cronologia li { position: relative; margin: 0; padding: 0 0 1.6rem; }
+.prosa .cronologia li::before { content: ""; position: absolute; z-index: 1; left: calc(var(--asse) - var(--rientro) - 8px); top: .3rem; width: 16px; height: 16px; box-sizing: border-box; border-radius: 50%; background: var(--blu); border: 3px solid var(--carta); box-shadow: 0 0 0 2px var(--blu); }
+.prosa .cronologia li > strong:first-child, .prosa .cronologia li > p:first-child > strong:first-child { display: block; font: 600 1.1rem/1.3 var(--titoli); color: var(--blu); letter-spacing: .01em; margin-bottom: .2rem; }
+.prosa .cronologia li p { margin: 0 0 .8rem; }
+.prosa .cronologia li p:last-child { margin-bottom: 0; }
+.prosa .cronologia li.decennio { width: fit-content; margin: .6rem 0 1.5rem; padding: .35rem 1rem; border-radius: 999px; background: var(--notte); color: #fff; font: 600 1.05rem/1.2 var(--titoli); letter-spacing: .02em; }
+.prosa .cronologia li.decennio:first-child { margin-top: 0; }
+.prosa .cronologia li.decennio::before { width: 24px; height: 24px; top: calc(50% - 12px); left: calc(var(--asse) - var(--rientro) - 12px); background: var(--notte); border-width: 4px; box-shadow: 0 0 0 2px var(--notte); }
+@media (max-width: 560px) { .prosa .cronologia { --asse: .6rem; --rientro: 1.9rem; } }
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .prosa .cronologia::after { animation: cronologia-cresce linear both; animation-timeline: view(); animation-range: cover 50vh cover calc(100% - 30vh); }
+    .prosa .cronologia li { animation: cronologia-entra linear both; animation-timeline: view(); animation-range: entry 0% entry 80%; }
+    .prosa .cronologia li::before { animation: cronologia-accendi linear both; animation-timeline: view(); animation-range: cover 0% cover 45%; }
+    @keyframes cronologia-cresce { from { transform: scaleY(0); } }
+    @keyframes cronologia-entra { from { opacity: 0; transform: translateY(.8rem); } }
+    @keyframes cronologia-accendi { from { background: var(--carta); box-shadow: 0 0 0 2px var(--linea); } }
+  }
+}
 img.copertina { width: 100%; margin-bottom: 1.5rem; }
 
 /* collegamenti ai documenti: un'etichetta col tipo di file */

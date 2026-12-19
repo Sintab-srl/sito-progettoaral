@@ -10,6 +10,7 @@ Here are some suggestions for a first tour, for mathematics teachers who are not
 The articles and diaries linked on this page are in Italian; the glossary and diary index pages are in English.
 
 ## By school level
+{: .a-capo}
 
 ### I teach in kindergarten
 
