@@ -19,15 +19,15 @@ evidenza:
     largo: true
   - titolo: I testi ArAl
     testo: G. Navarra (2022). Aritmetica e Algebra. Un percorso intrecciato dai 5 ai 14 anni.
-    immagine: /assets/img/evidenza/testi-aral.jpg
+    immagine: /assets/img/evidenza/testi-aral.svg
     url: /2023/12/04/10755/
   - titolo: Matematica e pensiero relazionale
     testo: G. Navarra, M.G. Della Picca, A. Traverso (2023). Un percorso educativo per la scuola primaria.
-    immagine: /assets/img/evidenza/mpr.jpg
+    immagine: /assets/img/evidenza/mpr.svg
     url: /2023/12/04/g-navarra-m-g-della-picca-a-traverso-2023-matematica-e-pensiero-relazionale-un-percorso-educativo-per-la-scuola-primaria-classe-prima-sintab-edizioni-sulmona-aq/
   - titolo: I materiali ArAl
     testo: Le carte UGUALE. Cinque mazzi e sette giochi con Zezè e Rino, collezionisti di semi.
-    immagine: /assets/img/evidenza/carte-uguale.jpg
+    immagine: /assets/img/evidenza/carte-uguale.svg
     url: /2024/12/20/le-carte-uguale/
   - titolo: La Collana ArAl
     testo: Le 14 Unità della Collana, ora disponibili presso Sintab Edizioni.

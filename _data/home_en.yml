@@ -19,15 +19,15 @@ evidenza:
     largo: true
   - titolo: The ArAl books
     testo: "G. Navarra (2022). Aritmetica e Algebra. Un percorso intrecciato dai 5 ai 14 anni (Arithmetic and Algebra: an intertwined path from age 5 to 14). In Italian."
-    immagine: /assets/img/evidenza/testi-aral.jpg
+    immagine: /assets/img/evidenza/testi-aral.svg
     url: /2023/12/04/10755/
   - titolo: Mathematics and relational thinking
     testo: G. Navarra, M.G. Della Picca, A. Traverso (2023). An educational path for primary school. In Italian.
-    immagine: /assets/img/evidenza/mpr.jpg
+    immagine: /assets/img/evidenza/mpr.svg
     url: /2023/12/04/g-navarra-m-g-della-picca-a-traverso-2023-matematica-e-pensiero-relazionale-un-percorso-educativo-per-la-scuola-primaria-classe-prima-sintab-edizioni-sulmona-aq/
   - titolo: The ArAl materials
     testo: The UGUALE (EQUAL) cards. Five decks and seven games with Zezè and Rino, seed collectors. In Italian.
-    immagine: /assets/img/evidenza/carte-uguale.jpg
+    immagine: /assets/img/evidenza/carte-uguale.svg
     url: /2024/12/20/le-carte-uguale/
   - titolo: The ArAl Series in English
     testo: The Theoretical Frame, the Glossary and the Teaching Units translated into English.
