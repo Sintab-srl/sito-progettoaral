@@ -130,7 +130,7 @@ h1, h2, h3, h4 { font-family: var(--titoli); color: var(--notte); line-height: 1
 .eroe-quadri i:nth-child(4) { background: var(--celeste); }
 .eroe-quadri i:nth-child(5) { background: var(--blu); }
 .eroe-quadri i:nth-child(6) { background: var(--verde); }
-@media (max-width: 820px) { .eroe-griglia { grid-template-columns: 1fr; gap: 1rem; padding-top: 2rem; } .eroe-figura { max-width: 280px; aspect-ratio: 2 / 1; order: -1; justify-self: start; } .eroe-figura .simbolo { font-size: 2rem; } .eroe-figura .s4 { font-size: 3rem; top: 10%; } .eroe-figura .s3, .eroe-figura .s5 { display: none; } }
+@media (max-width: 820px) { .eroe-griglia { grid-template-columns: 1fr; gap: 1rem; padding-top: 2rem; } .eroe-figura { display: none; } }
 @media (prefers-reduced-motion: no-preference) {
   .simbolo { animation: galleggia 7s ease-in-out infinite; }
   .s2 { animation-delay: -2s; } .s4 { animation-delay: -4s; } .s6 { animation-delay: -1s; } .s3 { animation-delay: -3s; }
