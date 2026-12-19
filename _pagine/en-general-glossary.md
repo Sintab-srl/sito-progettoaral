@@ -4,7 +4,7 @@ permalink: "/en/general-glossary/"
 lang: en
 ref: glossario-generale
 ---
-Each term links to its entry in English, except the five marked *in Italian*, which are diagrams with Italian text. An English version of an earlier edition of this glossary (74 terms, 2003) is in
+Each term links to its entry in English. An English version of an earlier edition of this glossary (74 terms, 2003) is in
 [*The Theoretical Frame and The Glossary*](/wp-content/uploads/2016/01/001052_theoryglossary.pdf) (PDF), together with the theoretical framework of the project.
 
 1. [Additive (form, representation)](/en/glossary/additive-form-representation/)
@@ -18,7 +18,7 @@ Each term links to its entry in English, except the five marked *in Italian*, wh
 9. [Cartesian (representation of a relation)](/en/glossary/cartesian-representation-of-a-relation/)
 10. [Codomain (of a function)](/en/glossary/codomain-of-a-function/)
 11. [Collective (confronting, discussion)](/en/glossary/collective-confronting-discussion/)
-12. [Composition of relations](/2020/11/15/composizione-di-relazioni/) *(in Italian)*
+12. [Composition of relations](/en/glossary/composition-of-relations/)
 13. [Computational (aspect)](/en/glossary/computational-aspect/)
 14. Concluding indicator *see* [Equal (sign)](/en/glossary/equal-sign/)
 15. Confronting *see* [Collective (confronting, discussion)](/en/glossary/collective-confronting-discussion/)
@@ -39,7 +39,7 @@ Each term links to its entry in English, except the five marked *in Italian*, wh
 30. Functional (relation) *see* [Function](/en/glossary/function/)
 31. Graph (of a relation) *see* [Cartesian (representation of a relation)](/en/glossary/cartesian-representation-of-a-relation/)
 32. Hybrid (equation, representation) *see* [Pseudo equation](/en/glossary/pseudo-equation-hybrid-equation/)
-33. [Image](/2020/11/15/immagine/) *(in Italian)*
+33. [Image](/en/glossary/image/)
 34. [Indeterminate](/en/glossary/indeterminate/)
 35. Indicator (letter as) *see* [Letter (the use of)](/en/glossary/letter-the-use-of/)
 36. Ingenuous (discovery) *see* [Symbol euphoria](/en/glossary/symbol-euphoria/)
@@ -59,8 +59,8 @@ Each term links to its entry in English, except the five marked *in Italian*, wh
 50. Name (of the number) *see* [Canonical / non-canonical (representation, form)](/en/glossary/canonical-non-canonical-representation-form/)
 51. [Negotiating](/en/glossary/negotiating/)
 52. [Opaque / transparent (with respect to meaning)](/en/glossary/opaque-transparent-with-respect-to-meaning/)
-53. [Order relation](/2020/11/15/relazione-dordine/) *(in Italian)*
-54. [Ordered pairs](/2020/11/15/coppie-ordinate/) *(in Italian)*
+53. [Order relation](/en/glossary/order-relation/)
+54. [Ordered pairs](/en/glossary/ordered-pairs/)
 55. [Paraphrasing](/en/glossary/paraphrasing/)
 56. [Partisan (reading of the text)](/en/glossary/partisan-reading-of-the-text/)
 57. Placeholder (letter as) *see* [Letter (the use of)](/en/glossary/letter-the-use-of/)
@@ -72,7 +72,7 @@ Each term links to its entry in English, except the five marked *in Italian*, wh
 63. [Process / product](/en/glossary/process-product/)
 64. [Protocol](/en/glossary/protocol/)
 65. [Pseudo equation, hybrid equation](/en/glossary/pseudo-equation-hybrid-equation/)
-66. [Ratio](/2020/11/15/rapporto/) *(in Italian)*
+66. [Ratio](/en/glossary/ratio/)
 67. [Regularity](/en/glossary/regularity/)
 68. [Relation](/en/glossary/relation/)
 69. [Relational (thought, reading, aspect)](/en/glossary/relational-thought-reading-aspect/)
