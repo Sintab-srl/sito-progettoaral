@@ -7,7 +7,7 @@ Copertine MPR: i .webp trasparenti di Sintab Edizioni (repo Sintab-srl/sito-sint
 """
 import sys
 from pathlib import Path
-from PIL import Image, ImageChops, ImageDraw, ImageOps
+from PIL import Image, ImageOps
 
 R = Path(__file__).resolve().parent.parent
 OUT = R / "assets" / "img" / "evidenza"
@@ -74,17 +74,11 @@ neutro = s.point(lambda x: 255 if x < 28 else 0)
 im = Image.composite(chiaro, im, neutro)
 quadrato(im, margine=30).save(OUT / "carte-uguale.jpg", quality=86, optimize=True)
 
-# --- Trenino (ArAl-DDI): via il fondo grigio. Si riempie da fuori fino al contorno scuro del disegno.
-im = Image.open(R / "assets/img/TreninoGemini.png").convert("RGB")
-scuro = im.convert("L").point(lambda v: 0 if v < 95 else 255).convert("RGB")
-for p in [(0, 0), (im.width - 1, 0), (0, im.height - 1), (im.width - 1, im.height - 1)]:
-    ImageDraw.floodfill(scuro, p, (255, 0, 0), thresh=0)
-r, g, _ = scuro.split()
-fondo = ImageChops.multiply(r.point(lambda v: 255 if v == 255 else 0), g.point(lambda v: 255 if v == 0 else 0))  # rosso puro = fondo
-pulito = Image.composite(Image.new("RGB", im.size, BIANCO), im, fondo)
-disegno = ImageOps.invert(fondo).getbbox()
-pulito = pulito.crop(disegno)
-pulito = ImageOps.expand(pulito, border=12, fill=BIANCO)
+# --- Trenino (ArAl-DDI): il PNG di Gemini ha già il fondo trasparente (i pixel trasparenti sono grigi:
+# vanno composti sul bianco, non ripuliti a mano). Si ritagliano solo i margini vuoti.
+im = Image.open(R / "assets/img/TreninoGemini.png").convert("RGBA")
+im = im.crop(im.getchannel("A").getbbox())
+pulito = ImageOps.expand(su_bianco(im), border=12, fill=BIANCO)
 pulito.thumbnail((1400, 1400), Image.LANCZOS)
 pulito.save(OUT / "trenino.png", optimize=True)
 
