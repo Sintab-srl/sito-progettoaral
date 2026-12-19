@@ -1,3 +1,6 @@
-{%- comment -%} Trova il gruppo del menu che contiene la pagina corrente {%- endcomment -%}
+{%- comment -%} Trova il gruppo del menu che contiene la pagina corrente.
+Una pagina che non è nel menu può indicarne un'altra con `sezione_di` (es. le voci del glossario inglese:
+sezione_di: /en/general-glossary/) e ne prende briciole e barra laterale. {%- endcomment -%}
 {%- assign sezione = nil -%}
-{%- for g in menu -%}{%- for v in g.voci -%}{%- if v.url == page.url %}{% assign sezione = g %}{% endif -%}{%- endfor -%}{%- endfor -%}
+{%- assign cerca_url = page.sezione_di | default: page.url -%}
+{%- for g in menu -%}{%- for v in g.voci -%}{%- if v.url == cerca_url %}{% assign sezione = g %}{% assign voce_sezione = v %}{% endif -%}{%- endfor -%}{%- endfor -%}

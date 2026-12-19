@@ -4,17 +4,17 @@ permalink: "/en/general-glossary/"
 lang: en
 ref: glossario-generale
 ---
-Each term links to its entry in Italian. An English version of an earlier edition of this glossary (74 terms, 2003) is in
+The English entries are being added: terms not yet translated link to their entry in Italian. An English version of an earlier edition of this glossary (74 terms, 2003) is in
 [*The Theoretical Frame and The Glossary*](/wp-content/uploads/2016/01/001052_theoryglossary.pdf) (PDF), together with the theoretical framework of the project.
 
 [All terms](/category/glossario-generale/) (in Italian)
 
-1. [Additive (form, representation)](/2015/07/21/additiva-forma-rappresentazione/)
-2. [Algebraic babbling](/2015/07/21/balbettio-algebrico/)
+1. [Additive (form, representation)](/en/glossary/additive-form-representation/)
+2. [Algebraic babbling](/en/glossary/algebraic-babbling/)
 3. [Argumentation](/2015/07/21/argomentare-argomentazione-2/)
 4. [Arrow representation](/2015/04/17/sagittale-rappresentazione/)
 5. Bijective (correspondence, function) *see* [Function](/2015/05/26/funzione-anche-suriettiva/)
-6. [Brioshi](/2015/07/21/brioshi/)
+6. [Brioshi](/en/glossary/brioshi/)
 7. [Cancellation laws](/2015/05/24/leggi-di-cancellazione/)
 8. [Canonical / non-canonical (representation, form)](/2015/07/21/canonica-non-canonica-rappresentazione-forma/)
 9. [Cartesian (representation of a relation)](/2015/07/21/cartesiana-rappresentazione-di-una-relazione/)
@@ -25,7 +25,7 @@ Each term links to its entry in Italian. An English version of an earlier editio
 14. Concluding indicator *see* [Equal (sign)](/2015/03/01/uguale-segno/)
 15. Confronting *see* [Collective (confronting, discussion)](/2015/07/21/condividere-anche-collettivo-confronto-discussione/)
 16. [Describing (in a mathematical language)](/2015/07/21/descrivere-in-linguaggio-matematico-2/)
-17. [Devolution](/2015/07/21/devoluzione/)
+17. [Devolution](/en/glossary/devolution/)
 18. [Diary (transcription of recordings of classroom activities)](/2015/07/21/diario-trascrizione-di-registrazioni-di-attivita-di-classe/)
 19. [Didactical contract](/2015/07/21/contratto-didattico-2/)
 20. [Didactical mediator](/2015/05/19/mediatore-didattico/)
@@ -57,7 +57,7 @@ Each term links to its entry in Italian. An English version of an earlier editio
 46. [Mathematical phrase](/2015/07/21/frase-matematica/)
 47. Metaphor *see* [Didactical mediator](/2015/05/19/mediatore-didattico/)
 48. [Micro-situations and micro-decisions](/2015/05/16/microsituazioni-e-microdecisioni/)
-49. Multiplicative (form) *see* [Additive (form, representation)](/2015/07/21/additiva-forma-rappresentazione/)
+49. Multiplicative (form) *see* [Additive (form, representation)](/en/glossary/additive-form-representation/)
 50. Name (of the number) *see* [Canonical / non-canonical (representation, form)](/2015/07/21/canonica-non-canonica-rappresentazione-forma/)
 51. [Negotiating](/2015/05/16/negoziazione/)
 52. [Opaque / transparent (with respect to meaning)](/2015/05/12/opaco-trasparente-rispetto-al-significato/)

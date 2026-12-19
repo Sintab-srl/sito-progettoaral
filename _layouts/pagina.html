@@ -4,7 +4,7 @@ layout: default
 {% include lingua.html %}{% include sezione.html %}
 <header class="intestazione{% if sezione %} colore-{{ sezione.colore }}{% endif %}">
   <div class="contenitore">
-    <nav class="briciole" aria-label="{{ t.briciole_aria }}"><a href="{{ t.home }}">Home</a>{% if sezione %} <span>/</span> {{ sezione.titolo }}{% endif %}</nav>
+    <nav class="briciole" aria-label="{{ t.briciole_aria }}"><a href="{{ t.home }}">Home</a>{% if sezione %} <span>/</span> {{ sezione.titolo }}{% if page.sezione_di %} <span>/</span> <a href="{{ page.sezione_di }}">{{ voce_sezione.titolo }}</a>{% endif %}{% endif %}</nav>
     <h1>{{ page.title }}</h1>
   </div>
 </header>

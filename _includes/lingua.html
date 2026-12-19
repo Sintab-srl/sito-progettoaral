@@ -9,4 +9,6 @@ Lingua della pagina (campo `lang`, predefinito it): testi dell'interfaccia (`t`)
 {%- if page.ref -%}
   {%- for p in site.pages %}{% if p.ref == page.ref and p.lang == t.altra.lang %}{% assign traduzione = p.url %}{% endif %}{% endfor -%}
   {%- for p in site.pagine %}{% if p.ref == page.ref and p.lang == t.altra.lang %}{% assign traduzione = p.url %}{% endif %}{% endfor -%}
+  {%- comment %} Voci inglesi del glossario: l'originale italiano è un articolo {% endcomment -%}
+  {%- if lang == "en" and traduzione == nil %}{% assign originale = site.posts | where: "ref", page.ref | first %}{% if originale %}{% assign traduzione = originale.url %}{% endif %}{% endif -%}
 {%- endif -%}

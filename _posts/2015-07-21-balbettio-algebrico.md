@@ -1,6 +1,7 @@
 ---
 title: "Balbettio algebrico"
 date: "2015-07-21 08:35:31 +0200"
+ref: glossario-balbettio-algebrico
 categories: []
 ---
 È una metafora elaborata all’interno del progetto ArAl che accosta le modalità dell’apprendimento del linguaggio algebrico a quelle del linguaggio naturale. Il bambino, nell’apprendimento del linguaggio naturale si appropria poco alla volta dei suoi significati e delle regole che lo supportano, che sviluppa gradualmente attraverso imitazioni, errori, invenzioni, aggiustamenti, gratificazioni sino agli approfondimenti dell’età scolare, quando imparerà a leggere e a riflettere sugli aspetti grammaticali e sintattici della lingua. Analogamente prefiguriamo debba avvenire per il linguaggio algebrico.\
