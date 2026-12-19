@@ -1,6 +1,7 @@
 ---
 title: "Diari Progetto ArAl 2022/2023"
 permalink: "/diari-progetto-aral-20222023/"
+ref: diari-2022-2023
 ---
 **Scuola dell’infanzia**
 

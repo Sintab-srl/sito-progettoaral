@@ -1,6 +1,7 @@
 ---
 title: "La metodologia"
 permalink: "/la-metodologia-2/"
+ref: metodologia
 ---
 ### La Metodologia delle Trascrizioni Pluricommentate (MTP)
 

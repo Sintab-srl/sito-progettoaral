@@ -1,6 +1,7 @@
 ---
 title: "Diari e Microdiari"
 permalink: "/diari-2/"
+ref: diari
 ---
 Approfondisci [La metodologia delle Trascrizioni Pluricommentate](/la-metodologia-2/).
 

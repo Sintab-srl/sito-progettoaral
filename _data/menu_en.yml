@@ -22,10 +22,10 @@
   descrizione: The methodology of multi-commented classroom diaries
   colore: arancio
   voci:
-    - { titolo: The methodology, url: /la-metodologia-2/, it: true }
-    - { titolo: Diaries and microdiaries, url: /diari-2/, it: true }
-    - { titolo: Diaries 2022/2023, url: /diari-progetto-aral-20222023/, it: true }
-    - { titolo: Diaries 2023/2024, url: /diari-progetto-aral-20232024/, it: true }
+    - { titolo: The methodology, url: /en/methodology/ }
+    - { titolo: Diaries and microdiaries, url: /en/diaries/ }
+    - { titolo: Diaries 2022/2023, url: /en/diaries-2022-2023/ }
+    - { titolo: Diaries 2023/2024, url: /en/diaries-2023-2024/ }
 - titolo: Early Algebra curriculum
   breve: Curriculum
   descrizione: A vertical curriculum from age 5 to 14

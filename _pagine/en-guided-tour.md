@@ -4,10 +4,10 @@ permalink: "/en/guided-tour/"
 lang: en
 ref: visita-guidata
 ---
-[<img alt="Omini-frecce-380x267" class="a-sinistra" src="/wp-content/uploads/2015/07/omini-frecce-380x267.jpg"/>](/wp-content/uploads/2015/07/omini-frecce-380x267.jpg)Visitors who come to the site for the first time may feel a little lost.\
+<img alt="" class="a-sinistra" src="/assets/img/visita-guidata.svg" width="380" height="267"/>Visitors who come to the site for the first time may feel a little lost.\
 Here are some suggestions for a first tour, for mathematics teachers who are not yet familiar with early algebra and for language teachers who are interested in these topics.
 
-The articles and diaries linked on this page are in Italian; the glossary pages are in English, with entries in Italian.
+The articles and diaries linked on this page are in Italian; the glossary and diary index pages are in English.
 
 ## By school level
 
@@ -19,13 +19,13 @@ After reading the short text on the [Home page](/en/), go on with an [article on
 
 ### I teach mathematics in primary school
 
-After reading the short text on the [Home page](/en/), go on with an [article on a linguistic conception of algebra](/2015/03/27/navarra-2009/); you can then explore at least some of the key concepts in the [Glossary for kindergarten and Year 1 teachers](/en/early-years-glossary/) and in the [General Glossary](/en/general-glossary/). Finally, you could read some [diaries](/diari-2/), look at the [ArAl 2.0](/aral-2-0/) objects or at one of the [Online Training Paths](/2013/04/19/percorsi-di-formazione-in-rete-pfr/).
+After reading the short text on the [Home page](/en/), go on with an [article on a linguistic conception of algebra](/2015/03/27/navarra-2009/); you can then explore at least some of the key concepts in the [Glossary for kindergarten and Year 1 teachers](/en/early-years-glossary/) and in the [General Glossary](/en/general-glossary/). Finally, you could read some [diaries](/en/diaries/), look at the [ArAl 2.0](/aral-2-0/) objects or at one of the [Online Training Paths](/2013/04/19/percorsi-di-formazione-in-rete-pfr/).
 
 ---
 
 ### I teach mathematics and science in lower secondary school
 
-After reading the short text on the [Home page](/en/), go on with an [article on the approach to generalisation with young pupils in an early algebra setting](/2013/05/23/cusi-navarra-2012/); you can then explore at least some of the key concepts in the [General Glossary](/en/general-glossary/). Finally, you could read some [diaries](/diari-2/).
+After reading the short text on the [Home page](/en/), go on with an [article on the approach to generalisation with young pupils in an early algebra setting](/2013/05/23/cusi-navarra-2012/); you can then explore at least some of the key concepts in the [General Glossary](/en/general-glossary/). Finally, you could read some [diaries](/en/diaries/).
 
 ---
 
