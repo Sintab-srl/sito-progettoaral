@@ -163,6 +163,8 @@ h1, h2, h3, h4 { font-family: var(--titoli); color: var(--notte); line-height: 1
 .scheda:hover { transform: translateY(-3px); box-shadow: 0 2px 4px rgba(19, 23, 74, .08), 0 16px 36px rgba(19, 23, 74, .12); color: var(--testo); }
 .scheda-img { display: grid; place-items: center; aspect-ratio: 4/3; background: #fff; padding: 1rem; border-bottom: 1px solid var(--linea); }
 .scheda-img img { max-height: 100%; object-fit: contain; border-radius: 6px; }
+.scheda:not(.scheda-larga) .scheda-img { padding: 0; }
+.scheda:not(.scheda-larga) .scheda-img img { width: 100%; height: 100%; object-fit: cover; border-radius: 0; }
 .scheda-corpo { display: flex; flex-direction: column; gap: .3rem; padding: 1rem 1.2rem 1.3rem; font-size: .98rem; line-height: 1.45; }
 .scheda-corpo strong { font: 600 1.1rem var(--titoli); color: var(--notte); }
 .scheda-larga { grid-column: 1 / -1; flex-direction: row; align-items: center; }
