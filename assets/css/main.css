@@ -114,7 +114,7 @@ h1, h2, h3, h4 { font-family: var(--titoli); color: var(--notte); line-height: 1
 .s3 { left: 0; top: 38%; color: var(--rosso); font-size: clamp(2rem, 4vw, 3.2rem); }
 .s4 { left: 38%; top: 30%; color: #8FB3D3; font-size: clamp(3.5rem, 8vw, 7rem); }
 .s5 { left: 10%; top: 62%; color: var(--arancio); font-size: clamp(2.2rem, 4.5vw, 3.6rem); }
-.s6 { right: 8%; top: 52%; color: var(--verde); }
+.s6 { right: 8%; top: 52%; color: var(--verde); font-style: italic; }
 .s7 { right: 30%; top: 8%; color: var(--notte); opacity: .25; }
 .eroe-quadri { position: absolute; left: 0; right: 0; bottom: 4%; display: grid; grid-template-columns: repeat(6, 1fr); gap: 8px; }
 .eroe-quadri i { aspect-ratio: 1; border-radius: 8px; box-shadow: inset 0 -4px 0 rgba(0, 0, 0, .12); }
