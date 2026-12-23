@@ -15,7 +15,7 @@ Materiali sulla MatematOchetta presenti nel sito:
 - Situazioni problematiche: [Powerpoint con le situazioni](/wp-content/uploads/2015/10/matematochetta_problemi_14_SitoNuovo_01.pdf), [Guida per l’insegnante](/wp-content/uploads/2015/10/MatematochettaProblemi_AnalisiAPriori.pdf). NB: Si suggerisce di risolvere le situazioni presentate nel powerpoint e di riflettere sulla loro trasposizione nella classe (modalità didattiche, possibili difficoltà degli alunni, strategie per la loro soluzione) PRIMA di leggere l’analisi a priori illustrata nella Guida.
 - Unità 13: [Le tessere del gioco](/wp-content/uploads/2017/11/Tessere-Sito-02.pdf)
 
-Il gioco della MatematOchetta costituisce un’espansione del gioco originale (La MatematOca), presentato nell’[Unitò 3 della Collana ArAl.](/2023/12/04/la-collana-aral/)\
+Il gioco della MatematOchetta costituisce un’espansione del gioco originale (La MatematOca), presentato nell’[Unità 3 della Collana ArAl.](/2023/12/04/la-collana-aral/)\
 2010: Nasce dall’intuizione e dall’entusiasmo di alcune docenti di scuola dell’infanzia del 2° Circolo di Porto Torres. 2010-2012: L’idea iniziale viene sviluppata assieme ad insegnanti dei gruppi ArAl di Trieste, Sassari e Motta S.Giovanni (RC).\
 2012: Una versione aggiornata viene presentata al Convegno di Castel S.Pietro.\
 2012-2016: viene sperimentata in classi di scuola dell’infanzia e prima primaria da docenti di istituti o Reti ArAl.\

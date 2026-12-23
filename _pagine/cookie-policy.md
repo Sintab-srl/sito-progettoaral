@@ -35,4 +35,4 @@ Questi cookie sono usati per visualizzare annunci pubblicitari rilevanti per te 
 
 #### **Siti Web e servizi di terze parti**
 
-Il Sito potrebbe contenere collegamenti ad altri siti Web che dispongono di una propria informativa sulla privacy che può essere diverse da quella adottata dal nostro sito e che quindi non risponde di questi siti.
+Il Sito potrebbe contenere collegamenti ad altri siti Web che dispongono di una propria informativa sulla privacy che può essere diversa da quella adottata dal nostro sito e che quindi non risponde di questi siti.

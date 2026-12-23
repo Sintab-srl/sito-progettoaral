@@ -5,7 +5,7 @@ ref: aral-2-0
 ---
 **CANTIERE APERTO**
 
-1. Competenza: individuare [rappresentazioni](/2015/04/26/rappresentazione-2/) equivalenti di uno stesso numero espresse in [forma canonica o non canonic](/2015/07/21/canonica-non-canonica-rappresentazione-forma/)a [argomentando](/2015/07/21/argomentare-argomentazione-2/) le scelte effettuate\
+1. Competenza: individuare [rappresentazioni](/2015/04/26/rappresentazione-2/) equivalenti di uno stesso numero espresse in [forma canonica o non canonica](/2015/07/21/canonica-non-canonica-rappresentazione-forma/) [argomentando](/2015/07/21/argomentare-argomentazione-2/) le scelte effettuate\
 2. Competenza: individuare rappresentazioni equivalenti di uno stesso numero espresse in linguaggio naturale e in linguaggio matematico, senza fare calcoli, argomentando le scelte effettuate\
 3. Competenza: saper interpretare e confrontare scritture contenenti delle [lettere](/2015/05/22/lettera-uso-della-3/), argomentando le scelte effettuate
 
