@@ -1,6 +1,7 @@
 ---
 title: "Progetto MTPAL"
 permalink: "/progetto-mtpal-2/"
+ref: mtpal
 ---
 Le trascrizioni del Progetto MTPAL si trovano nella pagina [Diari](/diari-2/)
 

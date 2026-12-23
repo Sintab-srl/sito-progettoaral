@@ -1,6 +1,7 @@
 ---
 title: "Diffusione Scientifica"
 permalink: "/diffusione-scientifica/"
+ref: diffusione
 ---
 Questa pagina è allo stato di bozza.
 

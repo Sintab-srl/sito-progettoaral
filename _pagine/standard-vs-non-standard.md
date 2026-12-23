@@ -1,6 +1,7 @@
 ---
 title: "Standard vs Non standard"
 permalink: "/standard-vs-non-standard/"
+ref: standard-non-standard
 ---
 **Le cinque tipologie di problemi**
 

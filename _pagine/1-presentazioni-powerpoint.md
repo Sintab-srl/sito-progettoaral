@@ -1,6 +1,7 @@
 ---
 title: "Presentazioni Powerpoint"
 permalink: "/1-presentazioni-powerpoint/"
+ref: presentazioni
 ---
 Le presentazioni in Powerpoint, in lingua italiana (o in inglese), si riferiscono a conferenze generali, relazioni, incontri con gruppi ArAl o seminari tenuti da Nicolina A. Malara,  responsabile scientifica del [GREM](http://archivio.matematica.unimore.it/site/home/attivita-culturali---piano-lauree-scientifiche/attivita-di-formazione/articolo115007662.html) e del progetto ArAl o da Giancarlo Navarra, membro del GREM e co-responsabile scientifico del progetto ArAl.
 

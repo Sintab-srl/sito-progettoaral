@@ -1,6 +1,7 @@
 ---
 title: "Competenze e problemi"
 permalink: "/parte-3/"
+ref: competenze-problemi
 ---
 #### Temi ai quali si riferiscono le prove per la costruzione e/o la verifica delle competenze in ambiente early algebra (suscettibili di cambiamenti e integrazioni con la collaborazione degli insegnanti che li usano, vedi alla fine della pagina: Suggerimenti per l’utilizzo dei materiali)
 

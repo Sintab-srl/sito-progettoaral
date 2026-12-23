@@ -1,6 +1,7 @@
 ---
 title: "Manifesto ArAl-DDI – Parte 2: I trenini. Verso il futuro"
 permalink: "/ddi-prova-manifesto-2/"
+ref: ddi-manifesto-2
 ---
 Nel nuovo anno scolastico 2020/2021 il ritorno ad una didattica in presenza – almeno per la scuola dell’infanzia, la primaria e la secondaria di primo grado, livelli ai quali si rivolge il progetto ArAl – ci ha portato ad aggiornare e a sviluppare gli oggetti progettati per ArAl-DaD, convertendoli alla nuova situazione. È nato così il Progetto ArAl-DDI (ArAl per una Didattica Digitale Integrata).
 

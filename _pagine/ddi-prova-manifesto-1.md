@@ -1,6 +1,7 @@
 ---
 title: "Manifesto ArAl-DDI – Parte 1: Il Progetto ArAl-DaD. Si affronta l’emergenza"
 permalink: "/ddi-prova-manifesto-1/"
+ref: ddi-manifesto-1
 ---
 Quando nel marzo 2020 la pandemia di Coronavirus ha obbligato l’Italia al lockdown il mondo dell’educazione, dalla scuola dell’infanzia all’università, si è trovato nella condizione di dover gestire una situazione difficilissima e imprevedibile, che vedeva studenti e docenti, ognuno in uno studio improvvisato all’interno della propria abitazione, impegnati a costruire qualcosa che assomigliasse il più possibile ad una lezione in presenza.
 

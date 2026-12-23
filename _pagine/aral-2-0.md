@@ -1,6 +1,7 @@
 ---
 title: "ArAl 2.0"
 permalink: "/aral-2-0/"
+ref: aral-2-0
 ---
 **CANTIERE APERTO**
 

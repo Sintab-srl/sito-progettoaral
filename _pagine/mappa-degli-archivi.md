@@ -1,6 +1,7 @@
 ---
 title: "Mappa degli Archivi"
 permalink: "/mappa-degli-archivi/"
+ref: mappa-archivi
 ---
 A. Corsi di formazione
 

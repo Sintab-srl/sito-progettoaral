@@ -1,6 +1,7 @@
 ---
 title: "MatematOchetta"
 permalink: "/matematochetta/"
+ref: matematochetta-progetto
 ---
 [![isabella](/wp-content/uploads/2013/03/isabella.jpg)](/wp-content/uploads/2013/03/isabella.jpg)
 

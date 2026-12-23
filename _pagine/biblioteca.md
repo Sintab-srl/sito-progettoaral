@@ -1,6 +1,7 @@
 ---
 title: "Pubblicazioni – Publications"
 permalink: "/biblioteca/"
+ref: biblioteca
 ---
 ## **[<img alt="WorkInProgress-01" class="a-destra" src="/wp-content/uploads/2016/07/WorkInProgress-01.jpg"/>](/wp-content/uploads/2016/07/WorkInProgress-01.jpg)**
 

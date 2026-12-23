@@ -1,6 +1,7 @@
 ---
 title: "Progetto MTPAL"
 permalink: "/progetto-mtpal/"
+ref: mtpal-archivio
 ---
 Le trascrizioni del Progetto MTPAL si trovano nella pagina [Diari](https://progettoaral.wordpress.com/spazi-di-visita-3/diari-2/)
 

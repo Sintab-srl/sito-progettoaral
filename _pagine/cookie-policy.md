@@ -1,6 +1,7 @@
 ---
 title: "Cookie Policy"
 permalink: "/cookie-policy/"
+ref: cookie
 ---
 I cookies sono piccoli file inviati dal sito web visitato e sono memorizzati nel computer dell’utente.
 

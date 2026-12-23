@@ -1,6 +1,7 @@
 ---
 title: "Progetto Minivideo"
 permalink: "/progetto-minivideo/"
+ref: minivideo
 ---
 Il progetto (work in progress, [scarica pdf](/wp-content/uploads/2015/11/Video-Appunti_06.pdf))
 

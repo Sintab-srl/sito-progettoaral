@@ -21,8 +21,10 @@ it:
   piede: "Percorsi nell'aritmetica per favorire il pensiero prealgebrico: ricerca, materiali e diari di classe dalla scuola dell'infanzia alla secondaria di primo grado."
   facebook: Gruppo Facebook Progetto ArAl
   mappa: Mappa degli archivi
+  mappa_url: /mappa-degli-archivi/
   tutti: Tutti gli articoli
   cookie: Cookie e privacy
+  cookie_url: /cookie-policy/
   mesi: gennaio,febbraio,marzo,aprile,maggio,giugno,luglio,agosto,settembre,ottobre,novembre,dicembre
   # home
   aggiornato: aggiornato a
@@ -58,8 +60,10 @@ en:
   piede: "Paths in arithmetic to foster pre-algebraic thinking: research, materials and classroom diaries from kindergarten to lower secondary school."
   facebook: ArAl Project Facebook group
   mappa: Archive map
+  mappa_url: /en/archive-map/
   tutti: All articles
   cookie: Cookies and privacy
+  cookie_url: /en/cookie-policy/
   mesi: January,February,March,April,May,June,July,August,September,October,November,December
   aggiornato: updated
   visita: { testo: Start the guided tour, url: /en/guided-tour/ }

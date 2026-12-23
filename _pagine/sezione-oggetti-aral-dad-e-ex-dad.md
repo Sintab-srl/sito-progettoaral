@@ -1,6 +1,7 @@
 ---
 title: "Sezione Oggetti ArAl-DDI (e DaD)"
 permalink: "/sezione-oggetti-aral-dad-e-ex-dad/"
+ref: oggetti-ddi
 ---
 ## **Sezione Oggetti ArAl-DDI**
 

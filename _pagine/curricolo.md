@@ -1,6 +1,7 @@
 ---
 title: "Testo del Curricolo"
 permalink: "/curricolo/"
+ref: curricolo
 ---
 **Curricolo per l’insegnamento dell’aritmetica e dell’algebra nella scuola primaria e secondaria di primo grado nella prospettiva dell’early algebra**
 

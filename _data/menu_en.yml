@@ -31,17 +31,17 @@
   descrizione: A vertical curriculum from age 5 to 14
   colore: verde
   voci:
-    - { titolo: The curriculum, url: /curricolo/, it: true }
-    - { titolo: Competences and problems, url: /parte-3/, it: true }
-    - { titolo: Competence assessment tests, url: /parte-4-20132014/, it: true }
+    - { titolo: The curriculum, url: /en/curriculum/ }
+    - { titolo: Competences and problems, url: /en/competences-and-problems/ }
+    - { titolo: Competence assessment tests, url: /en/competence-tests/ }
 - titolo: Problems
   breve: Problems
   descrizione: Standard and non-standard problems in the classroom
   colore: giallo
   voci:
-    - { titolo: Introduction, url: /introduzione/, it: true }
-    - { titolo: Guide for teachers, url: /guida-per-i-docenti/, it: true }
-    - { titolo: Standard vs non-standard, url: /standard-vs-non-standard/, it: true }
+    - { titolo: Introduction, url: /en/problems-introduction/ }
+    - { titolo: Guide for teachers, url: /en/teachers-guide/ }
+    - { titolo: Standard vs non-standard, url: /en/standard-vs-non-standard/ }
 - titolo: Study area
   breve: Study
   descrizione: Publications, presentations, videos and images
@@ -49,19 +49,19 @@
   voci:
     - { titolo: Publications in English, url: /area-italiana-prova/area-inglese-prova/ }
     - { titolo: ArAl Teaching Units in English, url: /2016/01/15/aral-units/ }
-    - { titolo: FAQ, url: /faq-2/, it: true }
-    - { titolo: Further reading, url: /approfondimenti/, it: true }
-    - { titolo: PowerPoint presentations, url: /1-presentazioni-powerpoint/, it: true }
-    - { titolo: Video lessons, url: /lezioni-in-video/, it: true }
-    - { titolo: Gallery, url: /immagini/, it: true }
+    - { titolo: FAQ, url: /en/faq/ }
+    - { titolo: Further reading, url: /en/further-reading/ }
+    - { titolo: PowerPoint presentations, url: /en/powerpoint-presentations/ }
+    - { titolo: Video lessons, url: /en/video-lessons/ }
+    - { titolo: Gallery, url: /en/gallery/ }
 - titolo: Projects
   breve: Projects
   descrizione: The experimental projects born within ArAl
   colore: blu
   voci:
-    - { titolo: ArAl-DaD / DDI project, url: /manifesto-del-progetto-aral-ddi-ex-dad/, it: true }
-    - { titolo: ArAl 2.0, url: /aral-2-0/, it: true }
-    - { titolo: MatematOchetta, url: /matematochetta-2/, it: true }
-    - { titolo: Minivideo, url: /progetto-minivideo/, it: true }
+    - { titolo: ArAl-DaD / DDI project, url: /en/aral-ddi-project/ }
+    - { titolo: ArAl 2.0, url: /en/aral-2-0/ }
+    - { titolo: MatematOchetta, url: /en/matematochetta/ }
+    - { titolo: Minivideo, url: /en/minivideo-project/ }
     - { titolo: Online Training Paths, url: /percorsi-di-formazione-in-rete-pfr/, it: true }
-    - { titolo: MTPAL, url: /progetto-mtpal-2/, it: true }
+    - { titolo: MTPAL, url: /en/mtpal-project/ }

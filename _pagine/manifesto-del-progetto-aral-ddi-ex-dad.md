@@ -1,6 +1,7 @@
 ---
 title: "Manifesto e materiali del Progetto ArAl-DDI"
 permalink: "/manifesto-del-progetto-aral-ddi-ex-dad/"
+ref: aral-ddi
 ---
 Quando nel marzo 2020 la pandemia di Coronavirus ha obbligato l’Italia al lockdown il mondo dell’educazione, dalla scuola dell’infanzia all’università, si è trovato nella condizione di dover gestire una situazione difficilissima e imprevedibile.\
 Il Progetto ArAl, sulla spinta di insegnanti appartenenti a scuole e reti di istituti impegnati nella collaborazione, ha accolto immediatamente la sfida e ha avviato la progettazione di oggetti per una didattica della matematica a distanza (DaD), che sono stati battezzati Trenini. L’obiettivo principale era quello di evitare (o almeno limitare) il ritorno, da parte di insegnanti disorientati e impreparati alla didattica a distanza, ad esercizi di vecchio stampo, prospettiva questa educativamente dannosa in generale, e in particolare per un progetto teso ad innovare la didattica della matematica qual è il progetto ArAl.\

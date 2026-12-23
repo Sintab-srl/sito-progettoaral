@@ -43,9 +43,9 @@ together with the E-learning Channel of the site, is selected among the top 100 
 2008\
 opens the [ArAl site in the portal of the University of Modena and Reggio Emilia](http://www.aralweb.unimore.it/);\
 2009\
-launches the [Curriculum](/curricolo/) of arithmetic and algebra for primary and lower secondary school from the perspective of early algebra;\
+launches the [Curriculum](/en/curriculum/) of arithmetic and algebra for primary and lower secondary school from the perspective of early algebra;\
 2009-2014\
-develops the [MTPAL](/progetto-mtpal-2/) project (applying the Multi-Commented Transcripts Methodology to language education) in collaboration with experts from [GISCEL](http://www.giscel.it/);\
+develops the [MTPAL](/en/mtpal-project/) project (applying the Multi-Commented Transcripts Methodology to language education) in collaboration with experts from [GISCEL](http://www.giscel.it/);\
 2013\
 opens a new site-blog, www.progettoaral.wordpress.com;\
 2014\

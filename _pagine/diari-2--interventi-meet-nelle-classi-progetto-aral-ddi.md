@@ -1,6 +1,7 @@
 ---
 title: "Interventi (Meet, Zoom, Teams) nelle classi"
 permalink: "/diari-2/interventi-meet-nelle-classi-progetto-aral-ddi/"
+ref: interventi-meet
 ---
 La parte più intensa delle consuete attività del Progetto ArAl riguarda la collaborazione annuale con istituti o reti di istituti di tutta Italia. Ogni collaborazione si articola in tre momenti, intervallati fra loro di due-tre mesi; ogni momento dura due giorni durante i quali si intrecciano gli interventi dell’esperto nelle classi e due incontri con i docenti.
 

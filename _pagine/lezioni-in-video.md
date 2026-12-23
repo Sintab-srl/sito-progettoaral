@@ -1,6 +1,7 @@
 ---
 title: "Lezioni in video"
 permalink: "/lezioni-in-video/"
+ref: lezioni-video
 ---
 I video visibili sinora sono cinque, e si riferiscono ad una conferenza su invito tenuta da G. Navarra presso il Dipartimento di Matematica dell’università di Firenze il 2 dicembre 2013, avente per tema “Verso una didattica dell’aritmetica che favorisca il pensiero prealgebrico. Ipotesi per un curricolo verticale dai 5 ai 14 anni”.\
 Il video originale è stato suddiviso in cinque estratti in modo tale che ognuno di essi costituisca una lezione della durata di circa 12-15 minuti.\

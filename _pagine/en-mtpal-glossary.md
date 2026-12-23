@@ -4,7 +4,7 @@ permalink: "/en/mtpal-glossary/"
 lang: en
 ref: glossario-mtpal
 ---
-This glossary was written together with linguists within the [MTPAL](/progetto-mtpal-2/) project
+This glossary was written together with linguists within the [MTPAL](/en/mtpal-project/) project
 (Multi-Commented Transcripts Methodology in Language Education). Each term links to its entry in Italian.
 
 1. [Arguing, argumentation](/2015/07/21/argomentare-argomentazione-2/)

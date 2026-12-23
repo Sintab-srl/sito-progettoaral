@@ -1,6 +1,7 @@
 ---
 title: "Traccia per i docenti"
 permalink: "/guida-per-i-docenti/"
+ref: traccia-docenti
 ---
 L’insegnante per prima cosa verifica che il testo del problema standard che intende modificare sia coerente e comprensibile (spesso gli autori danno per scontate informazioni che sono, al contrario, tutt’altro che scontate).\
 Se ha deciso di far progettare e realizzare un video dai suoi alunni, è opportuno che lo testi con qualche collega o con gli esperti ArAl prima di proporlo alla sua classe. Al fine di ipotizzare possibili errori degli alunni, si consiglia l’analisi a priori del problema.

@@ -14,13 +14,13 @@ The articles and diaries linked on this page are in Italian; the glossary and di
 
 ### I teach in kindergarten
 
-After reading the short text on the [Home page](/en/), go on with an [article on the search for regularities](/2015/07/12/navarra-g-2006-la-ricerca-di-regolarita-per-favorire-lo-sviluppo-del-pensiero-relazionale/); you can then explore at least some of the general concepts in the [Glossary](/en/early-years-glossary/) devoted to this school level; finally, you could browse the pages of the [MatematOchetta Project](/matematochetta-2/) and read some of its [diaries and microdiaries](/category/matematochetta/).
+After reading the short text on the [Home page](/en/), go on with an [article on the search for regularities](/2015/07/12/navarra-g-2006-la-ricerca-di-regolarita-per-favorire-lo-sviluppo-del-pensiero-relazionale/); you can then explore at least some of the general concepts in the [Glossary](/en/early-years-glossary/) devoted to this school level; finally, you could browse the pages of the [MatematOchetta Project](/en/matematochetta/) and read some of its [diaries and microdiaries](/category/matematochetta/).
 
 ---
 
 ### I teach mathematics in primary school
 
-After reading the short text on the [Home page](/en/), go on with an [article on a linguistic conception of algebra](/2015/03/27/navarra-2009/); you can then explore at least some of the key concepts in the [Glossary for kindergarten and Year 1 teachers](/en/early-years-glossary/) and in the [General Glossary](/en/general-glossary/). Finally, you could read some [diaries](/en/diaries/), look at the [ArAl 2.0](/aral-2-0/) objects or at one of the [Online Training Paths](/2013/04/19/percorsi-di-formazione-in-rete-pfr/).
+After reading the short text on the [Home page](/en/), go on with an [article on a linguistic conception of algebra](/2015/03/27/navarra-2009/); you can then explore at least some of the key concepts in the [Glossary for kindergarten and Year 1 teachers](/en/early-years-glossary/) and in the [General Glossary](/en/general-glossary/). Finally, you could read some [diaries](/en/diaries/), look at the [ArAl 2.0](/en/aral-2-0/) objects or at one of the [Online Training Paths](/2013/04/19/percorsi-di-formazione-in-rete-pfr/).
 
 ---
 
@@ -38,4 +38,4 @@ After reading the short text on the [Home page](/en/), go on with two articles: 
 
 ### I teach language and literature
 
-After reading the short text on the [Home page](/en/), go on with an article on [Early algebra: a relational approach to arithmetic to promote a linguistic conception of algebra](/2015/03/27/navarra-2009/ "Navarra (2009)"); you can then explore at least some of the key concepts in the [Glossary](/en/mtpal-glossary/) developed by ArAl researchers and GISCEL experts within the [MTPAL](/progetto-mtpal-2/) project. Finally, you could read some of the [diaries](/category/mtpal/) produced within that project.
+After reading the short text on the [Home page](/en/), go on with an article on [Early algebra: a relational approach to arithmetic to promote a linguistic conception of algebra](/2015/03/27/navarra-2009/ "Navarra (2009)"); you can then explore at least some of the key concepts in the [Glossary](/en/mtpal-glossary/) developed by ArAl researchers and GISCEL experts within the [MTPAL](/en/mtpal-project/) project. Finally, you could read some of the [diaries](/category/mtpal/) produced within that project.

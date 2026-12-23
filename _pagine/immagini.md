@@ -1,6 +1,7 @@
 ---
 title: "Galleria"
 permalink: "/immagini/"
+ref: galleria
 ---
 Immagini che testimoniano i vari aspetti del progetto ArAl: attività in classe, interventi di ricercatori nelle classi, materiali di lavoro, protocolli, partecipazioni a convegni, eccetera. Possono essere utilizzate per presentazioni powerpoint, articoli, poster, locandine, esperienze nelle classi, commenti ai diari o servire come fonte di ispirazione per attività e riflessioni di tipo teorico o metodologico.
 

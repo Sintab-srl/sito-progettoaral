@@ -1,6 +1,7 @@
 ---
 title: "Manifesto ArAl-DDI- Parte 3: Gli oggetti ArAl-DDI. La struttura dei trenini. Le guide."
 permalink: "/ddi-prova-manifesto-3/"
+ref: ddi-manifesto-3
 ---
 Ogni ‘trenino’ è formato da una ‘LOCOMOTIVA’ (un video) e da uno o più ‘VAGONI’ (presentazioni powerpoint):
 

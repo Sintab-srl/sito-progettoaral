@@ -1,6 +1,7 @@
 ---
 title: "Approfondimenti"
 permalink: "/approfondimenti/"
+ref: approfondimenti
 ---
 Questioni di carattere teorico, metodologico, disciplinare, operativo, con lo scopo di fornire agli insegnanti che si accostano all’early algebra e al progetto ArAl *chiarimenti, ampliamenti, strumenti, spunti di riflessione.*\
 Potremmo pensare ad una sorta di WikiArAl*,* intesa come enciclopedia *collaborativa* nel senso che gli utenti possono proporre alla comunità l’inserimento di voci relative a temi particolarmente sensibili.

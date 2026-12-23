@@ -1,6 +1,7 @@
 ---
 title: "Progetto MEMO"
 permalink: "/progetto-memo/"
+ref: memo
 ---
 [![Memo_02](/wp-content/uploads/2014/09/memo_02.jpg)](/wp-content/uploads/2014/09/memo_02.jpg) [Memo](http://istruzione.comune.modena.it/memo/)
 

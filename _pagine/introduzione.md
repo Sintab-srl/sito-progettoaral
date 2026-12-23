@@ -1,6 +1,7 @@
 ---
 title: "Introduzione"
 permalink: "/introduzione/"
+ref: problemi-introduzione
 ---
 Alunni delle classi introdotte da più o meno tempo all’early algebra vengono educati, sin dalla prima primaria, ad affrontare in modi non convenzionali problemi tradizionali rappresentando un numero che non conoscono attraverso un simbolo e producendo quelle che abbiamo chiamato *equazioni per gioco*. Dal punto di vista operativo, la difficoltà per gli insegnanti che collaborano con il progetto ArAl è rappresentata dal fatto che la maggior parte dei libri di testo in uso propone quasi esclusivamente dei *problemi verbali standar*d (quindi con un’impostazione **procedurale**) e *questo diventa un notevole ostacolo per una didattica proiettata verso l’early algebr*a (quindi con un’impostazione **relazionale**).  Da qui la scelta di dedicare uno spazio ai *problemi verbali standard*, con cui gli insegnanti devono confrontarsi quotidianamente, e alla loro trasformazione in *problemi non standard.* Le indicazioni e le attività riportate in questa sede sono state messe a punto da un gruppo di ricerca e in buona parte sono state sperimentate nelle classi che collaborano al Progetto ArAl. Ogni docente interessato a questo lavoro, a seconda delle competenze sue, della classe e dei propri obiettivi, potrà utilizzare queste trasformazioni sia per introdurre o rinforzare concetti sia per verificare il livello di acquisizione di competenze già costruite.
 
